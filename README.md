@@ -6,8 +6,8 @@
 CLAUDE CODE STATS
 ==================================================
 
-  Sessions   1131            Tokens     22.1B
-  Duration   1316h 15m       Projects   554
+  Sessions   1118            Tokens     22.2B
+  Duration   1310h 34m       Projects   538
 
 ```
 
@@ -15,7 +15,7 @@ CLAUDE CODE STATS
 TOP PROJECTS
 ==================================================
 
-  top secret     ####################  804h 32m
+  top secret     ####################   807h 5m
   untitled-canv... ###-----------------   120h 6m
   gdm-autorater  ##------------------    99h 4m
   untitled-b95e  #-------------------   53h 54m
@@ -27,11 +27,11 @@ TOP PROJECTS
 RECENT SESSIONS
 ==================================================
 
-  2026-11-24  untitled-...  untitled                    2.8M        2m
-  2026-11-24  top secret  **********                  5.5M        3m
-  2026-11-24  top secret  **********                  6.1M        7m
-  2026-11-24  top secret  **********                 49.7M    3h 13m
-  2026-11-23  top secret  **********                150.6M   41h 34m
+  2026-11-30  real-agen...  untitled                  332.5k        0m
+  2026-11-30  real-agen...  untitled                  219.8k        0m
+  2026-11-30  top secret  **********                114.1M       55m
+  2026-11-30  top secret  **********                122.6M       54m
+  2026-11-30  top secret  **********                164.3M     1h 5m
 
 ```
 

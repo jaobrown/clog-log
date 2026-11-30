@@ -1,18 +1,36 @@
 {
-  "generatedAt": "2026-11-30T13:37:54.311Z",
+  "generatedAt": "2026-11-30T17:00:30.358Z",
   "username": "jaobrown",
   "summary": {
-    "totalSessions": 1131,
-    "totalDurationMs": 4738504931,
-    "totalTokens": 22112193801,
-    "projectCount": 554
+    "totalSessions": 1118,
+    "totalDurationMs": 4718090390,
+    "totalTokens": 22245160979,
+    "projectCount": 538
   },
   "projects": [
     {
       "projectName": "top secret",
-      "totalSessions": 278,
-      "totalDurationMs": 2896368682,
+      "totalSessions": 281,
+      "totalDurationMs": 2905509249,
       "sessions": [
+        {
+          "id": "7bf663ff-1b77-47e5-9a01-87375a2db4ea",
+          "title": "**********",
+          "timestamp": "2026-11-30T16:07:48.914Z",
+          "totalDurationMs": 3357649
+        },
+        {
+          "id": "83584ad5-86df-42ff-a05e-2aa9e4d1549b",
+          "title": "**********",
+          "timestamp": "2026-11-30T16:03:35.367Z",
+          "totalDurationMs": 3281498
+        },
+        {
+          "id": "58e8585c-8a8e-4405-ab36-12ee351045d8",
+          "title": "**********",
+          "timestamp": "2026-11-30T16:00:19.060Z",
+          "totalDurationMs": 3903048
+        },
         {
           "id": "9fc021dd-2c59-4d69-b8c7-1a25a3cc26ed",
           "title": "**********",
@@ -636,30 +654,6 @@
           "title": "**********",
           "timestamp": "2026-11-05T23:56:31.944Z",
           "totalDurationMs": 0
-        },
-        {
-          "id": "1158e4e0-b5bf-4e28-b6e9-cff73450fa2c",
-          "title": "**********",
-          "timestamp": "2026-10-28T20:13:53.513Z",
-          "totalDurationMs": 462684
-        },
-        {
-          "id": "c9be71db-50c9-41b6-ad02-8ce340d1d8eb",
-          "title": "**********",
-          "timestamp": "2026-10-28T20:13:53.513Z",
-          "totalDurationMs": 744010
-        },
-        {
-          "id": "e583e8ea-0cc0-47c9-8fb7-69c8f608f67b",
-          "title": "**********",
-          "timestamp": "2026-10-28T16:02:26.801Z",
-          "totalDurationMs": 71638
-        },
-        {
-          "id": "c2180bae-3782-43ce-8608-40643d55bf4c",
-          "title": "**********",
-          "timestamp": "2026-10-28T15:38:51.565Z",
-          "totalDurationMs": 123296
         },
         {
           "id": "1beb0e87-85b2-457c-bc55-dd582a76c08b",
@@ -1358,19 +1352,6 @@
       ]
     },
     {
-      "projectName": "artifact-review-akhfumhg",
-      "totalSessions": 1,
-      "totalDurationMs": 15530920,
-      "sessions": [
-        {
-          "id": "878fcd7c-d64e-4108-9100-b478c64242a4",
-          "title": null,
-          "timestamp": "2026-10-29T22:19:25.576Z",
-          "totalDurationMs": 15530920
-        }
-      ]
-    },
-    {
       "projectName": "design-reference-library",
       "totalSessions": 25,
       "totalDurationMs": 12407903,
@@ -1684,19 +1665,6 @@
       ]
     },
     {
-      "projectName": "artifact-conformance-ayq6ovc1",
-      "totalSessions": 1,
-      "totalDurationMs": 3228394,
-      "sessions": [
-        {
-          "id": "ddae147d-f70f-473e-ae56-0458bb0ff870",
-          "title": null,
-          "timestamp": "2026-10-29T19:15:11.544Z",
-          "totalDurationMs": 3228394
-        }
-      ]
-    },
-    {
       "projectName": "sleep-tech-two",
       "totalSessions": 1,
       "totalDurationMs": 3096163,
@@ -1706,19 +1674,6 @@
           "title": null,
           "timestamp": "2026-07-24T19:01:26.991Z",
           "totalDurationMs": 3096163
-        }
-      ]
-    },
-    {
-      "projectName": "artifact-review-_tm1i4wi",
-      "totalSessions": 1,
-      "totalDurationMs": 2747186,
-      "sessions": [
-        {
-          "id": "f6b271bc-55ab-4617-a096-63bac1a870ac",
-          "title": null,
-          "timestamp": "2026-10-29T19:20:11.516Z",
-          "totalDurationMs": 2747186
         }
       ]
     },
@@ -2280,19 +2235,6 @@
       ]
     },
     {
-      "projectName": "artifact-conformance-em0gw60m",
-      "totalSessions": 1,
-      "totalDurationMs": 763404,
-      "sessions": [
-        {
-          "id": "8c859e6d-052f-4a72-a2c4-1c40988fe66b",
-          "title": null,
-          "timestamp": "2026-10-29T20:13:16.326Z",
-          "totalDurationMs": 763404
-        }
-      ]
-    },
-    {
       "projectName": "benchmark-replication",
       "totalSessions": 1,
       "totalDurationMs": 757827,
@@ -2302,19 +2244,6 @@
           "title": null,
           "timestamp": "2026-11-04T05:43:14.043Z",
           "totalDurationMs": 757827
-        }
-      ]
-    },
-    {
-      "projectName": "artifact-review-_dmydpyv",
-      "totalSessions": 1,
-      "totalDurationMs": 736494,
-      "sessions": [
-        {
-          "id": "c8290f82-27df-4b4c-816c-8e2044dffc7e",
-          "title": null,
-          "timestamp": "2026-10-29T22:12:17.186Z",
-          "totalDurationMs": 736494
         }
       ]
     },
@@ -2367,32 +2296,6 @@
           "title": null,
           "timestamp": "2026-11-04T07:04:14.780Z",
           "totalDurationMs": 711670
-        }
-      ]
-    },
-    {
-      "projectName": "artifact-conformance-mhs94q96",
-      "totalSessions": 1,
-      "totalDurationMs": 694486,
-      "sessions": [
-        {
-          "id": "6963006f-5266-4c47-970c-77aae0c5f02b",
-          "title": null,
-          "timestamp": "2026-10-29T20:09:50.121Z",
-          "totalDurationMs": 694486
-        }
-      ]
-    },
-    {
-      "projectName": "artifact-review-2y3_a02z",
-      "totalSessions": 1,
-      "totalDurationMs": 669414,
-      "sessions": [
-        {
-          "id": "289d8ebc-e32a-4df0-b427-91ed478c8192",
-          "title": null,
-          "timestamp": "2026-10-30T02:39:13.465Z",
-          "totalDurationMs": 669414
         }
       ]
     },
@@ -2481,32 +2384,6 @@
       ]
     },
     {
-      "projectName": "artifact-review-4ahn8ynx",
-      "totalSessions": 1,
-      "totalDurationMs": 599556,
-      "sessions": [
-        {
-          "id": "cdec6a07-3f2c-4490-98bb-fa342d4e537c",
-          "title": null,
-          "timestamp": "2026-10-29T18:53:50.253Z",
-          "totalDurationMs": 599556
-        }
-      ]
-    },
-    {
-      "projectName": "artifact-review-v9wi7j8w",
-      "totalSessions": 1,
-      "totalDurationMs": 597861,
-      "sessions": [
-        {
-          "id": "d72e71c5-9851-438e-827d-842a5b23b5b0",
-          "title": null,
-          "timestamp": "2026-10-30T02:39:18.359Z",
-          "totalDurationMs": 597861
-        }
-      ]
-    },
-    {
       "projectName": "polish-review",
       "totalSessions": 1,
       "totalDurationMs": 597395,
@@ -2533,32 +2410,6 @@
       ]
     },
     {
-      "projectName": "artifact-review-gtlbkr_0",
-      "totalSessions": 1,
-      "totalDurationMs": 548350,
-      "sessions": [
-        {
-          "id": "0e29804b-b05b-41d7-ba89-384ffcab55f9",
-          "title": null,
-          "timestamp": "2026-10-29T19:10:31.095Z",
-          "totalDurationMs": 548350
-        }
-      ]
-    },
-    {
-      "projectName": "artifact-conformance-t767hmgi",
-      "totalSessions": 1,
-      "totalDurationMs": 541561,
-      "sessions": [
-        {
-          "id": "8c2b0623-2b73-4ce6-ba1b-e07017cc31f7",
-          "title": null,
-          "timestamp": "2026-10-29T20:23:33.139Z",
-          "totalDurationMs": 541561
-        }
-      ]
-    },
-    {
       "projectName": "code-review",
       "totalSessions": 1,
       "totalDurationMs": 532613,
@@ -2581,19 +2432,6 @@
           "title": null,
           "timestamp": "2026-11-04T15:33:56.246Z",
           "totalDurationMs": 497893
-        }
-      ]
-    },
-    {
-      "projectName": "artifact-review-r8funpb_",
-      "totalSessions": 1,
-      "totalDurationMs": 489288,
-      "sessions": [
-        {
-          "id": "20180199-69c3-4ff2-b90b-e9dc063a654e",
-          "title": null,
-          "timestamp": "2026-10-29T18:45:08.819Z",
-          "totalDurationMs": 489288
         }
       ]
     },
@@ -2650,19 +2488,6 @@
       ]
     },
     {
-      "projectName": "artifact-review-yqxayry4",
-      "totalSessions": 1,
-      "totalDurationMs": 448111,
-      "sessions": [
-        {
-          "id": "351240d3-51b2-45f1-b2c4-d3463cccc9e1",
-          "title": null,
-          "timestamp": "2026-10-29T22:11:05.948Z",
-          "totalDurationMs": 448111
-        }
-      ]
-    },
-    {
       "projectName": "fit-review",
       "totalSessions": 1,
       "totalDurationMs": 447881,
@@ -2672,32 +2497,6 @@
           "title": null,
           "timestamp": "2026-11-04T14:11:20.785Z",
           "totalDurationMs": 447881
-        }
-      ]
-    },
-    {
-      "projectName": "artifact-review-jzb39b_l",
-      "totalSessions": 1,
-      "totalDurationMs": 436536,
-      "sessions": [
-        {
-          "id": "49e15aaf-ebb5-4d58-be5e-8ef78a27e70e",
-          "title": null,
-          "timestamp": "2026-10-30T02:29:35.792Z",
-          "totalDurationMs": 436536
-        }
-      ]
-    },
-    {
-      "projectName": "artifact-review-v3s63kpw",
-      "totalSessions": 1,
-      "totalDurationMs": 435055,
-      "sessions": [
-        {
-          "id": "e5152b3b-0ae7-43ff-b2cf-42fbb19241e7",
-          "title": null,
-          "timestamp": "2026-10-29T19:02:56.482Z",
-          "totalDurationMs": 435055
         }
       ]
     },
@@ -2737,19 +2536,6 @@
           "title": null,
           "timestamp": "2026-11-19T21:36:52.636Z",
           "totalDurationMs": 407745
-        }
-      ]
-    },
-    {
-      "projectName": "artifact-review-cmhqmmt4",
-      "totalSessions": 1,
-      "totalDurationMs": 406134,
-      "sessions": [
-        {
-          "id": "508ba94d-f2cd-45ee-a41b-28aa84c53d0d",
-          "title": null,
-          "timestamp": "2026-10-30T04:19:07.280Z",
-          "totalDurationMs": 406134
         }
       ]
     },
@@ -2832,19 +2618,6 @@
       ]
     },
     {
-      "projectName": "artifact-review-3alzekmk",
-      "totalSessions": 1,
-      "totalDurationMs": 370831,
-      "sessions": [
-        {
-          "id": "238be364-4e35-44e1-bf3e-8d7e6a1e3c43",
-          "title": null,
-          "timestamp": "2026-10-29T20:06:26.966Z",
-          "totalDurationMs": 370831
-        }
-      ]
-    },
-    {
       "projectName": "untitled-canvas-a3a9",
       "totalSessions": 1,
       "totalDurationMs": 360198,
@@ -2906,19 +2679,6 @@
           "title": null,
           "timestamp": "2026-11-04T16:25:32.827Z",
           "totalDurationMs": 345244
-        }
-      ]
-    },
-    {
-      "projectName": "artifact-review-p1njarbx",
-      "totalSessions": 1,
-      "totalDurationMs": 338036,
-      "sessions": [
-        {
-          "id": "ca640985-ed7a-4fbd-88bf-8a6f40a45261",
-          "title": null,
-          "timestamp": "2026-10-29T21:41:25.266Z",
-          "totalDurationMs": 338036
         }
       ]
     },
@@ -7489,6 +7249,19 @@
       ]
     },
     {
+      "projectName": "real-agent-drawing-f42e",
+      "totalSessions": 1,
+      "totalDurationMs": 16236,
+      "sessions": [
+        {
+          "id": "2c3f084d-cb80-4c05-8ce6-aaac8554a32d",
+          "title": null,
+          "timestamp": "2026-11-30T16:23:48.588Z",
+          "totalDurationMs": 16236
+        }
+      ]
+    },
+    {
       "projectName": "12",
       "totalSessions": 1,
       "totalDurationMs": 15973,
@@ -7996,6 +7769,19 @@
           "title": null,
           "timestamp": "2026-11-14T23:49:29.292Z",
           "totalDurationMs": 10313
+        }
+      ]
+    },
+    {
+      "projectName": "real-agent-drawing-c448",
+      "totalSessions": 1,
+      "totalDurationMs": 10273,
+      "sessions": [
+        {
+          "id": "9111c3c0-4f63-47f7-ba5a-c845961306c2",
+          "title": null,
+          "timestamp": "2026-11-30T16:23:20.464Z",
+          "totalDurationMs": 10273
         }
       ]
     },
@@ -9000,6 +8786,10 @@
     }
   ],
   "activity": {
+    "2026-11-30": {
+      "sessions": 9,
+      "durationMs": 10568704
+    },
     "2026-11-24": {
       "sessions": 4,
       "durationMs": 12428233
@@ -9063,10 +8853,6 @@
     "2026-11-05": {
       "sessions": 94,
       "durationMs": 24027177
-    },
-    "2026-10-28": {
-      "sessions": 4,
-      "durationMs": 1401628
     },
     "2026-10-15": {
       "sessions": 3,
@@ -9172,10 +8958,6 @@
       "sessions": 117,
       "durationMs": 37357226
     },
-    "2026-10-29": {
-      "sessions": 14,
-      "durationMs": 27471672
-    },
     "2026-07-24": {
       "sessions": 9,
       "durationMs": 12425235
@@ -9187,32 +8969,33 @@
     "2026-11-03": {
       "sessions": 4,
       "durationMs": 353788
-    },
-    "2026-10-30": {
-      "sessions": 4,
-      "durationMs": 2109945
     }
   },
   "tokenUsage": {
-    "inputTokens": 1058820,
-    "outputTokens": 120264161,
-    "cacheReadTokens": 21521471716,
-    "cacheCreationTokens": 469399104
+    "inputTokens": 1008124,
+    "outputTokens": 113424609,
+    "cacheReadTokens": 21718262247,
+    "cacheCreationTokens": 412465999
   },
   "toolUsage": {
-    "Skill": 102,
-    "ToolSearch": 1163,
+    "Bash": 36808,
+    "Artifact": 96,
+    "Skill": 103,
+    "Write": 3455,
+    "ToolSearch": 1169,
+    "mcp__playwright__browser_navigate": 17,
+    "mcp__playwright__browser_resize": 11,
+    "mcp__playwright__browser_take_screenshot": 2,
+    "Read": 9751,
+    "Agent": 572,
+    "mcp__t3-code__t3_background_wait": 527,
+    "mcp__t3-code__link_pull_request": 151,
+    "mcp__diffviz-browser__browser_resize": 5,
+    "mcp__diffviz-browser__browser_navigate": 7,
     "mcp__claude_ai_Slack__slack_read_thread": 21,
-    "Bash": 35883,
     "mcp__production-postgres-readonly__execute_sql": 363,
-    "Artifact": 91,
-    "Write": 3416,
-    "mcp__t3-code__link_pull_request": 150,
-    "mcp__t3-code__t3_background_wait": 522,
     "mcp__t3-code__watch_pull_request": 164,
     "mcp__t3-code__unwatch_pull_request": 70,
-    "Read": 12897,
-    "Agent": 564,
     "mcp__t3-code__html_preview": 21,
     "WebFetch": 324,
     "Edit": 3629,
@@ -9240,8 +9023,6 @@
     "mcp__playwright__browser_snapshot": 2,
     "SendMessage": 694,
     "TaskStop": 109,
-    "mcp__playwright__browser_resize": 8,
-    "mcp__playwright__browser_navigate": 14,
     "mcp__t3-code__preview_status": 1,
     "mcp__t3-code__preview_open": 6,
     "mcp__t3-code__preview_snapshot": 77,
@@ -9265,7 +9046,6 @@
     "mcp__claude_ai_Notion__notion-get-file-download-urls": 3,
     "ArtifactData": 218,
     "mcp__t3-code__list_thread_pull_requests": 1,
-    "mcp__diffviz-browser__browser_navigate": 5,
     "mcp__t3-code__preview_resize": 14,
     "Monitor": 66,
     "mcp__t3-code__t3_thread_search": 1,
@@ -9278,8 +9058,6 @@
     "mcp__claude_ai_Slack__slack_search_public": 8,
     "bash": 2,
     "mcp__local-postgres__query": 2,
-    "Glob": 245,
-    "Grep": 429,
     "mcp__ccd_turn__update_plan": 114,
     "mcp__Claude_Browser__preview_start": 16,
     "mcp__ccd_turn__wrap_up": 32,
@@ -9310,6 +9088,8 @@
     "mcp__Claude_Browser__browser_batch": 24,
     "mcp__Claude_Browser__resize_window": 36,
     "mcp__Claude_Browser__tabs_create": 3,
+    "Glob": 188,
+    "Grep": 237,
     "SendUserFile": 4,
     "mcp__Claude_Browser__tabs_close": 4,
     "TaskCreate": 38,
@@ -9325,7 +9105,7 @@
     "mcp__Control_Chrome__open_url": 2,
     "mcp__e038b537-e170-4c2e-904f-1d72b8aa51d3__slack_search_public": 2,
     "mcp__canvas__node_screenshot": 1680,
-    "mcp__canvas__canvas_read": 247,
+    "mcp__canvas__canvas_read": 249,
     "mcp__canvas__design_guide": 378,
     "mcp__canvas__canvas_screenshot": 41,
     "mcp__canvas__canvas_flag": 160,
@@ -9375,7 +9155,6 @@
     "mcp__contra-studio-app__studio_run_model": 1,
     "mcp__contra-studio-app__studio_get_generation": 86,
     "mcp__canvas__canvas_add_asset": 118,
-    "mcp__diffviz-browser__browser_resize": 3,
     "mcp__canvas__pin_ask": 12,
     "mcp__canvas__canvas_transfer": 13,
     "mcp__contra-studio-app__studio_quote_image": 32,
@@ -9394,6 +9173,7 @@
     "mcp__contra-studio-app__studio_quote_media": 2,
     "mcp__contra-studio-app__studio_get_budget": 12,
     "mcp__canvas__canvas_find": 6,
+    "mcp__canvas__canvas_draw": 3,
     "mcp__canvas__canvas_read_file": 2,
     "mcp__brand__brand_facts": 1,
     "mcp__studio__canvas_write_file": 2,
