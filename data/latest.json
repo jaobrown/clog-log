@@ -1,23 +1,71 @@
 {
-  "generatedAt": "2026-12-01T17:00:18.915Z",
+  "generatedAt": "2026-12-01T21:00:16.489Z",
   "username": "jaobrown",
   "summary": {
-    "totalSessions": 1123,
-    "totalDurationMs": 5764852199,
-    "totalTokens": 23006528096,
+    "totalSessions": 1132,
+    "totalDurationMs": 5786357780,
+    "totalTokens": 23193919210,
     "projectCount": 534
   },
   "projects": [
     {
       "projectName": "top secret",
-      "totalSessions": 286,
-      "totalDurationMs": 3529102161,
+      "totalSessions": 294,
+      "totalDurationMs": 3550588158,
       "sessions": [
+        {
+          "id": "01f529c3-51ee-4e0e-bfe8-e66ee063b4d8",
+          "title": "**********",
+          "timestamp": "2026-12-01T20:49:01.065Z",
+          "totalDurationMs": 257235
+        },
+        {
+          "id": "f15c0955-415d-4b4c-ab35-760b9829654d",
+          "title": "**********",
+          "timestamp": "2026-12-01T20:40:05.476Z",
+          "totalDurationMs": 230889
+        },
+        {
+          "id": "6a76ad9e-e175-43e2-a4a4-faf9ee351ccb",
+          "title": "**********",
+          "timestamp": "2026-12-01T19:23:20.674Z",
+          "totalDurationMs": 2714179
+        },
+        {
+          "id": "4f11712f-2d74-44a8-aa6d-e52681ec248f",
+          "title": "**********",
+          "timestamp": "2026-12-01T19:09:11.745Z",
+          "totalDurationMs": 3604402
+        },
+        {
+          "id": "1b3f8b28-ecaf-4922-8127-6ca6596a3ccf",
+          "title": "**********",
+          "timestamp": "2026-12-01T19:02:35.817Z",
+          "totalDurationMs": 1713371
+        },
+        {
+          "id": "e9c6f149-2951-4bb1-8ce6-ba3007b665ce",
+          "title": "**********",
+          "timestamp": "2026-12-01T18:56:09.073Z",
+          "totalDurationMs": 98805
+        },
+        {
+          "id": "2cb3403b-1654-4a53-b4a1-9a81b7b508a3",
+          "title": "**********",
+          "timestamp": "2026-12-01T18:39:58.635Z",
+          "totalDurationMs": 3572275
+        },
+        {
+          "id": "0dd7e61e-4d6d-4e2b-8a79-dec55620193a",
+          "title": "**********",
+          "timestamp": "2026-12-01T17:40:20.124Z",
+          "totalDurationMs": 4724258
+        },
         {
           "id": "60f7f7eb-1856-4f85-be9d-0397b9456e3f",
           "title": "**********",
           "timestamp": "2026-12-01T16:56:56.323Z",
-          "totalDurationMs": 43153
+          "totalDurationMs": 4613736
         },
         {
           "id": "38cdf9b5-e3a5-45fe-a0ca-0032380aa16b",
@@ -2519,6 +2567,25 @@
       ]
     },
     {
+      "projectName": "untitled-canvas-93ad",
+      "totalSessions": 2,
+      "totalDurationMs": 427329,
+      "sessions": [
+        {
+          "id": "6d5320b5-9a79-4819-b297-deb16ea179d2",
+          "title": null,
+          "timestamp": "2026-12-01T20:08:11.519Z",
+          "totalDurationMs": 19584
+        },
+        {
+          "id": "fb7217bf-ca1f-4a36-8b8c-6eb765852f6e",
+          "title": null,
+          "timestamp": "2026-11-19T21:36:52.636Z",
+          "totalDurationMs": 407745
+        }
+      ]
+    },
+    {
       "projectName": "css-reset-worker",
       "totalSessions": 1,
       "totalDurationMs": 425798,
@@ -2541,19 +2608,6 @@
           "title": null,
           "timestamp": "2026-11-15T04:03:30.637Z",
           "totalDurationMs": 413250
-        }
-      ]
-    },
-    {
-      "projectName": "untitled-canvas-93ad",
-      "totalSessions": 1,
-      "totalDurationMs": 407745,
-      "sessions": [
-        {
-          "id": "fb7217bf-ca1f-4a36-8b8c-6eb765852f6e",
-          "title": null,
-          "timestamp": "2026-11-19T21:36:52.636Z",
-          "totalDurationMs": 407745
         }
       ]
     },
@@ -8753,8 +8807,8 @@
   ],
   "activity": {
     "2026-12-01": {
-      "sessions": 1,
-      "durationMs": 43153
+      "sessions": 10,
+      "durationMs": 21548734
     },
     "2026-11-30": {
       "sessions": 20,
@@ -8942,27 +8996,36 @@
     }
   },
   "tokenUsage": {
-    "inputTokens": 1003882,
-    "outputTokens": 113595288,
-    "cacheReadTokens": 22474827517,
-    "cacheCreationTokens": 417101409
+    "inputTokens": 1006412,
+    "outputTokens": 114308894,
+    "cacheReadTokens": 22658808210,
+    "cacheCreationTokens": 419795694
   },
   "toolUsage": {
-    "Bash": 37535,
-    "ToolSearch": 1199,
+    "Bash": 38087,
+    "Read": 9840,
+    "ToolSearch": 1228,
+    "mcp__t3-code__link_pull_request": 160,
+    "mcp__t3-code__watch_pull_request": 188,
+    "mcp__t3-code__t3_thread_list": 20,
+    "mcp__t3-code__pull_request_list": 2,
+    "mcp__t3-code__t3_thread_read": 62,
+    "mcp__t3-code__t3_thread_send": 164,
+    "mcp__t3-code__t3_background_wait": 558,
+    "Edit": 3527,
+    "mcp__t3-code__pull_request_create": 8,
+    "mcp__t3-code__pull_request_read": 94,
+    "mcp__t3-code__pull_request_merge": 66,
+    "Write": 3452,
+    "mcp__t3-code__ci_logs": 29,
     "mcp__t3-code__link_pull_requests": 28,
-    "mcp__t3-code__watch_pull_request": 175,
-    "Read": 9817,
-    "Write": 3447,
+    "mcp__t3-code__unwatch_pull_request": 76,
     "mcp__playwright__browser_resize": 13,
     "mcp__playwright__browser_navigate": 19,
-    "mcp__t3-code__link_pull_request": 155,
     "Artifact": 102,
     "Skill": 104,
     "mcp__playwright__browser_take_screenshot": 2,
     "Agent": 582,
-    "mcp__t3-code__t3_background_wait": 544,
-    "Edit": 3523,
     "Glob": 178,
     "Grep": 369,
     "mcp__diffviz-browser__browser_resize": 5,
@@ -8971,24 +9034,17 @@
     "TaskStop": 120,
     "mcp__claude_ai_Slack__slack_read_thread": 21,
     "mcp__production-postgres-readonly__execute_sql": 363,
-    "mcp__t3-code__unwatch_pull_request": 70,
     "mcp__t3-code__html_preview": 21,
     "WebFetch": 324,
-    "mcp__t3-code__pull_request_create": 7,
-    "mcp__t3-code__pull_request_read": 93,
     "mcp__t3-code__pull_request_respond": 189,
-    "mcp__t3-code__pull_request_merge": 65,
     "mcp__t3-code__schedule_task": 9,
     "WebSearch": 203,
     "mcp__t3-code__request_secret": 17,
-    "mcp__t3-code__t3_thread_list": 18,
     "mcp__t3-code__t3_thread_wait": 24,
-    "mcp__t3-code__t3_thread_read": 47,
     "mcp__t3-code__delete_scheduled_task": 1,
     "mcp__claude_ai_Slack__slack_search_public_and_private": 13,
     "mcp__claude_ai_Slack__slack_read_channel": 15,
     "mcp__claude_ai_Slack__slack_send_message_draft": 11,
-    "mcp__t3-code__ci_logs": 28,
     "mcp__t3-code__ci_rerun": 23,
     "mcp__claude_ai_Slack__slack_read_file": 6,
     "mcp__t3-code__pull_request_update": 23,
@@ -9013,7 +9069,6 @@
     "PushNotification": 3,
     "mcp__t3-code__task_status": 14,
     "mcp__production-postgres-readonly__list_tables": 11,
-    "mcp__t3-code__t3_thread_send": 129,
     "mcp__claude_ai_Notion__notion-fetch": 11,
     "mcp__claude_ai_Notion__notion-get-file-download-urls": 3,
     "ArtifactData": 218,
@@ -9079,7 +9134,7 @@
     "mcp__canvas__node_screenshot": 1732,
     "mcp__canvas__design_guide": 391,
     "mcp__canvas__canvas_screenshot": 49,
-    "mcp__canvas__canvas_flag": 162,
+    "mcp__canvas__canvas_flag": 163,
     "mcp__canvas__canvas_arrange": 25,
     "mcp__canvas__pin_resolve": 308,
     "mcp__ccd_session__dismiss_task": 2,
@@ -9114,8 +9169,8 @@
     "mcp__e038b537-e170-4c2e-904f-1d72b8aa51d3__slack_read_file": 7,
     "mcp__e038b537-e170-4c2e-904f-1d72b8aa51d3__slack_search_public_and_private": 3,
     "mcp__ccd_session_mgmt__list_sessions": 1,
-    "mcp__canvas__media_budget": 123,
-    "mcp__canvas__media_ask": 27,
+    "mcp__canvas__media_budget": 127,
+    "mcp__canvas__media_ask": 28,
     "mcp__contra-studio-app__studio_create_workflow": 45,
     "mcp__contra-studio-app__studio_list_models": 43,
     "mcp__contra-studio-app__studio_approve_task_budget": 33,
