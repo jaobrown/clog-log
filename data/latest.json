@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-30T21:00:17.073Z",
+  "generatedAt": "2026-12-01T13:00:15.012Z",
   "username": "jaobrown",
   "summary": {
     "totalSessions": 1129,
-    "totalDurationMs": 5176896749,
-    "totalTokens": 22932886804,
+    "totalDurationMs": 5176927968,
+    "totalTokens": 22933584142,
     "projectCount": 540
   },
   "projects": [
@@ -2461,6 +2461,25 @@
       ]
     },
     {
+      "projectName": "start-here-748e",
+      "totalSessions": 5,
+      "totalDurationMs": 477346,
+      "sessions": [
+        {
+          "id": "8e52c7d1-a1e0-49ab-961f-fe045f5e6a8f",
+          "title": null,
+          "timestamp": "2026-11-30T20:59:04.516Z",
+          "totalDurationMs": 97909
+        },
+        {
+          "id": "faf16a6b-1807-4051-8084-c64c1ab3d29e",
+          "title": null,
+          "timestamp": "2026-11-30T20:56:49.022Z",
+          "totalDurationMs": 379437
+        }
+      ]
+    },
+    {
       "projectName": "untitled-canvas-a324",
       "totalSessions": 4,
       "totalDurationMs": 459973,
@@ -2522,25 +2541,6 @@
           "title": null,
           "timestamp": "2026-11-04T14:11:20.785Z",
           "totalDurationMs": 447881
-        }
-      ]
-    },
-    {
-      "projectName": "start-here-748e",
-      "totalSessions": 5,
-      "totalDurationMs": 446127,
-      "sessions": [
-        {
-          "id": "8e52c7d1-a1e0-49ab-961f-fe045f5e6a8f",
-          "title": null,
-          "timestamp": "2026-11-30T20:59:04.516Z",
-          "totalDurationMs": 66690
-        },
-        {
-          "id": "faf16a6b-1807-4051-8084-c64c1ab3d29e",
-          "title": null,
-          "timestamp": "2026-11-30T20:56:49.022Z",
-          "totalDurationMs": 379437
         }
       ]
     },
@@ -8832,7 +8832,7 @@
   "activity": {
     "2026-11-30": {
       "sessions": 20,
-      "durationMs": 40846771
+      "durationMs": 40877990
     },
     "2026-11-24": {
       "sessions": 4,
@@ -9016,14 +9016,14 @@
     }
   },
   "tokenUsage": {
-    "inputTokens": 1011546,
-    "outputTokens": 114680739,
-    "cacheReadTokens": 22399847990,
-    "cacheCreationTokens": 417346529
+    "inputTokens": 1011560,
+    "outputTokens": 114686129,
+    "cacheReadTokens": 22400521342,
+    "cacheCreationTokens": 417365111
   },
   "toolUsage": {
     "ToolSearch": 1185,
-    "Bash": 37342,
+    "Bash": 37343,
     "Read": 9945,
     "Write": 3500,
     "Artifact": 102,
@@ -9150,7 +9150,7 @@
     "mcp__e038b537-e170-4c2e-904f-1d72b8aa51d3__slack_search_public": 2,
     "mcp__canvas__canvas_read": 256,
     "mcp__canvas__canvas_draw": 10,
-    "mcp__canvas__node_screenshot": 1730,
+    "mcp__canvas__node_screenshot": 1732,
     "mcp__canvas__design_guide": 391,
     "mcp__canvas__canvas_screenshot": 49,
     "mcp__canvas__canvas_flag": 162,
