@@ -1,18 +1,30 @@
 {
-  "generatedAt": "2026-12-02T17:00:19.808Z",
+  "generatedAt": "2026-12-02T21:00:15.474Z",
   "username": "jaobrown",
   "summary": {
-    "totalSessions": 1133,
-    "totalDurationMs": 5829054249,
-    "totalTokens": 23643457478,
-    "projectCount": 529
+    "totalSessions": 1136,
+    "totalDurationMs": 5830042735,
+    "totalTokens": 23661664405,
+    "projectCount": 530
   },
   "projects": [
     {
       "projectName": "top secret",
-      "totalSessions": 300,
-      "totalDurationMs": 3594175408,
+      "totalSessions": 302,
+      "totalDurationMs": 3595029462,
       "sessions": [
+        {
+          "id": "8d6e2ae4-3833-4cb5-b4ac-7fa56205ca5c",
+          "title": "**********",
+          "timestamp": "2026-12-02T20:45:58.105Z",
+          "totalDurationMs": 723607
+        },
+        {
+          "id": "51c7c881-448f-42b7-9ac7-92c32ae8b6b6",
+          "title": "**********",
+          "timestamp": "2026-12-02T17:31:21.173Z",
+          "totalDurationMs": 130447
+        },
         {
           "id": "a7ccfdcf-ef1f-4d57-be62-08aaff905e5a",
           "title": "**********",
@@ -3593,6 +3605,19 @@
           "title": null,
           "timestamp": "2026-11-14T22:58:42.871Z",
           "totalDurationMs": 135579
+        }
+      ]
+    },
+    {
+      "projectName": "untitled-canvas-bac0",
+      "totalSessions": 1,
+      "totalDurationMs": 134432,
+      "sessions": [
+        {
+          "id": "c723b20f-87f4-4d71-92c6-d53df038d8e2",
+          "title": null,
+          "timestamp": "2026-12-02T17:18:53.110Z",
+          "totalDurationMs": 134432
         }
       ]
     },
@@ -8760,8 +8785,8 @@
   ],
   "activity": {
     "2026-12-02": {
-      "sessions": 4,
-      "durationMs": 9222770
+      "sessions": 7,
+      "durationMs": 10211256
     },
     "2026-12-01": {
       "sessions": 12,
@@ -8949,15 +8974,15 @@
     }
   },
   "tokenUsage": {
-    "inputTokens": 1007824,
-    "outputTokens": 116984695,
-    "cacheReadTokens": 23098630857,
-    "cacheCreationTokens": 426834102
+    "inputTokens": 1008074,
+    "outputTokens": 117185500,
+    "cacheReadTokens": 23115430461,
+    "cacheCreationTokens": 428040370
   },
   "toolUsage": {
-    "Bash": 39003,
-    "Read": 9866,
-    "Write": 3493,
+    "Read": 9896,
+    "Bash": 39067,
+    "Write": 3499,
     "Edit": 3535,
     "Agent": 591,
     "SendMessage": 696,
@@ -9082,10 +9107,10 @@
     "mcp__e038b537-e170-4c2e-904f-1d72b8aa51d3__slack_read_thread": 5,
     "mcp__Control_Chrome__open_url": 2,
     "mcp__e038b537-e170-4c2e-904f-1d72b8aa51d3__slack_search_public": 2,
-    "mcp__canvas__canvas_read": 256,
+    "mcp__canvas__canvas_read": 258,
     "mcp__canvas__canvas_draw": 10,
-    "mcp__canvas__node_screenshot": 1732,
-    "mcp__canvas__design_guide": 391,
+    "mcp__canvas__node_screenshot": 1739,
+    "mcp__canvas__design_guide": 396,
     "mcp__canvas__canvas_screenshot": 49,
     "mcp__canvas__canvas_flag": 163,
     "mcp__canvas__canvas_arrange": 25,
@@ -9133,7 +9158,7 @@
     "mcp__contra-studio-app__studio_approve_run": 8,
     "mcp__contra-studio-app__studio_run_model": 1,
     "mcp__contra-studio-app__studio_get_generation": 99,
-    "mcp__canvas__canvas_add_asset": 131,
+    "mcp__canvas__canvas_add_asset": 135,
     "mcp__canvas__pin_ask": 12,
     "mcp__canvas__canvas_transfer": 13,
     "mcp__contra-studio-app__studio_quote_image": 32,
