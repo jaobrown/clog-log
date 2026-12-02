@@ -1,18 +1,24 @@
 {
-  "generatedAt": "2026-12-02T13:00:20.176Z",
+  "generatedAt": "2026-12-02T17:00:19.808Z",
   "username": "jaobrown",
   "summary": {
-    "totalSessions": 1131,
-    "totalDurationMs": 5819989417,
-    "totalTokens": 23520735965,
-    "projectCount": 531
+    "totalSessions": 1133,
+    "totalDurationMs": 5829054249,
+    "totalTokens": 23643457478,
+    "projectCount": 529
   },
   "projects": [
     {
       "projectName": "top secret",
-      "totalSessions": 296,
-      "totalDurationMs": 3584952638,
+      "totalSessions": 300,
+      "totalDurationMs": 3594175408,
       "sessions": [
+        {
+          "id": "a7ccfdcf-ef1f-4d57-be62-08aaff905e5a",
+          "title": "**********",
+          "timestamp": "2026-12-02T14:24:01.115Z",
+          "totalDurationMs": 9222770
+        },
         {
           "id": "bac7d567-3cce-465e-8b42-7dcaf0114aa8",
           "title": "**********",
@@ -3851,19 +3857,6 @@
       ]
     },
     {
-      "projectName": "reviewer",
-      "totalSessions": 1,
-      "totalDurationMs": 103058,
-      "sessions": [
-        {
-          "id": "96295f4c-4e24-4c9b-81eb-dafbfa88de11",
-          "title": null,
-          "timestamp": "2026-11-02T02:18:13.938Z",
-          "totalDurationMs": 103058
-        }
-      ]
-    },
-    {
       "projectName": "batch-1",
       "totalSessions": 1,
       "totalDurationMs": 102269,
@@ -4861,19 +4854,6 @@
           "title": null,
           "timestamp": "2026-11-15T23:02:52.311Z",
           "totalDurationMs": 55018
-        }
-      ]
-    },
-    {
-      "projectName": "reviewer",
-      "totalSessions": 1,
-      "totalDurationMs": 54880,
-      "sessions": [
-        {
-          "id": "8ecf568a-0c5b-4923-bb02-e6a091ab9aab",
-          "title": null,
-          "timestamp": "2026-11-02T01:29:37.898Z",
-          "totalDurationMs": 54880
         }
       ]
     },
@@ -8779,6 +8759,10 @@
     }
   ],
   "activity": {
+    "2026-12-02": {
+      "sessions": 4,
+      "durationMs": 9222770
+    },
     "2026-12-01": {
       "sessions": 12,
       "durationMs": 55913214
@@ -8940,8 +8924,8 @@
       "durationMs": 77128342
     },
     "2026-11-02": {
-      "sessions": 4,
-      "durationMs": 676565
+      "sessions": 2,
+      "durationMs": 518627
     },
     "2026-10-20": {
       "sessions": 4,
@@ -8965,29 +8949,31 @@
     }
   },
   "tokenUsage": {
-    "inputTokens": 1007030,
-    "outputTokens": 116664466,
-    "cacheReadTokens": 22977160606,
-    "cacheCreationTokens": 425903863
+    "inputTokens": 1007824,
+    "outputTokens": 116984695,
+    "cacheReadTokens": 23098630857,
+    "cacheCreationTokens": 426834102
   },
   "toolUsage": {
-    "Read": 9874,
-    "Bash": 38745,
-    "Write": 3490,
-    "ToolSearch": 1253,
+    "Bash": 39003,
+    "Read": 9866,
+    "Write": 3493,
+    "Edit": 3535,
+    "Agent": 591,
+    "SendMessage": 696,
+    "mcp__t3-code__t3_background_wait": 577,
+    "ToolSearch": 1256,
+    "mcp__t3-code__link_pull_request": 170,
+    "mcp__t3-code__watch_pull_request": 198,
     "TaskStop": 124,
     "Skill": 110,
-    "mcp__t3-code__t3_background_wait": 570,
-    "mcp__t3-code__link_pull_request": 168,
     "mcp__t3-code__html_preview": 27,
     "mcp__t3-code__html_render": 10,
-    "mcp__t3-code__watch_pull_request": 197,
     "mcp__t3-code__ci_logs": 33,
     "mcp__t3-code__pull_request_read": 100,
     "mcp__t3-code__pull_request_update": 29,
     "mcp__t3-code__pull_request_merge": 73,
     "mcp__t3-code__pull_request_list": 16,
-    "Edit": 3531,
     "mcp__t3-code__t3_thread_list": 20,
     "mcp__t3-code__t3_thread_read": 62,
     "mcp__t3-code__t3_thread_send": 164,
@@ -8998,8 +8984,7 @@
     "mcp__playwright__browser_navigate": 19,
     "Artifact": 102,
     "mcp__playwright__browser_take_screenshot": 2,
-    "Agent": 582,
-    "Glob": 172,
+    "Glob": 170,
     "Grep": 331,
     "mcp__diffviz-browser__browser_resize": 5,
     "mcp__diffviz-browser__browser_navigate": 7,
@@ -9020,7 +9005,6 @@
     "mcp__claude_ai_Slack__slack_read_file": 6,
     "mcp__playwright__browser_run_code_unsafe": 2,
     "mcp__playwright__browser_snapshot": 2,
-    "SendMessage": 694,
     "mcp__t3-code__preview_status": 1,
     "mcp__t3-code__preview_open": 6,
     "mcp__t3-code__preview_snapshot": 77,
