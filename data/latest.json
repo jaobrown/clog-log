@@ -1,23 +1,35 @@
 {
-  "generatedAt": "2026-12-01T21:00:16.489Z",
+  "generatedAt": "2026-12-02T13:00:20.176Z",
   "username": "jaobrown",
   "summary": {
-    "totalSessions": 1132,
-    "totalDurationMs": 5786357780,
-    "totalTokens": 23193919210,
-    "projectCount": 534
+    "totalSessions": 1131,
+    "totalDurationMs": 5819989417,
+    "totalTokens": 23520735965,
+    "projectCount": 531
   },
   "projects": [
     {
       "projectName": "top secret",
-      "totalSessions": 294,
-      "totalDurationMs": 3550588158,
+      "totalSessions": 296,
+      "totalDurationMs": 3584952638,
       "sessions": [
+        {
+          "id": "bac7d567-3cce-465e-8b42-7dcaf0114aa8",
+          "title": "**********",
+          "timestamp": "2026-12-01T21:39:33.262Z",
+          "totalDurationMs": 13137338
+        },
+        {
+          "id": "bb85c693-4274-4804-a1ae-63aae5c30a31",
+          "title": "**********",
+          "timestamp": "2026-12-01T21:39:33.262Z",
+          "totalDurationMs": 11818517
+        },
         {
           "id": "01f529c3-51ee-4e0e-bfe8-e66ee063b4d8",
           "title": "**********",
           "timestamp": "2026-12-01T20:49:01.065Z",
-          "totalDurationMs": 257235
+          "totalDurationMs": 6026398
         },
         {
           "id": "f15c0955-415d-4b4c-ab35-760b9829654d",
@@ -29,7 +41,7 @@
           "id": "6a76ad9e-e175-43e2-a4a4-faf9ee351ccb",
           "title": "**********",
           "timestamp": "2026-12-01T19:23:20.674Z",
-          "totalDurationMs": 2714179
+          "totalDurationMs": 6353641
         },
         {
           "id": "4f11712f-2d74-44a8-aa6d-e52681ec248f",
@@ -2936,19 +2948,6 @@
       ]
     },
     {
-      "projectName": "single-model-pipeline-review",
-      "totalSessions": 1,
-      "totalDurationMs": 262469,
-      "sessions": [
-        {
-          "id": "22d12361-a7bd-4c29-a788-147930101316",
-          "title": null,
-          "timestamp": "2026-11-01T23:25:29.368Z",
-          "totalDurationMs": 262469
-        }
-      ]
-    },
-    {
       "projectName": "untitled-1573",
       "totalSessions": 1,
       "totalDurationMs": 257539,
@@ -2997,32 +2996,6 @@
           "title": null,
           "timestamp": "2026-11-04T23:36:01.323Z",
           "totalDurationMs": 243058
-        }
-      ]
-    },
-    {
-      "projectName": "continuation-01",
-      "totalSessions": 1,
-      "totalDurationMs": 238405,
-      "sessions": [
-        {
-          "id": "6edf2445-99d5-4c9d-acb9-a47f1d20a731",
-          "title": null,
-          "timestamp": "2026-11-02T00:51:51.348Z",
-          "totalDurationMs": 238405
-        }
-      ]
-    },
-    {
-      "projectName": "followup-01",
-      "totalSessions": 1,
-      "totalDurationMs": 231969,
-      "sessions": [
-        {
-          "id": "af8f040f-b24d-480e-9a62-7212d28ab8c2",
-          "title": null,
-          "timestamp": "2026-11-01T23:35:20.074Z",
-          "totalDurationMs": 231969
         }
       ]
     },
@@ -8807,8 +8780,8 @@
   ],
   "activity": {
     "2026-12-01": {
-      "sessions": 10,
-      "durationMs": 21548734
+      "sessions": 12,
+      "durationMs": 55913214
     },
     "2026-11-30": {
       "sessions": 20,
@@ -8967,8 +8940,8 @@
       "durationMs": 77128342
     },
     "2026-11-02": {
-      "sessions": 5,
-      "durationMs": 914970
+      "sessions": 4,
+      "durationMs": 676565
     },
     "2026-10-20": {
       "sessions": 4,
@@ -8989,52 +8962,50 @@
     "2026-11-03": {
       "sessions": 4,
       "durationMs": 353788
-    },
-    "2026-11-01": {
-      "sessions": 2,
-      "durationMs": 494438
     }
   },
   "tokenUsage": {
-    "inputTokens": 1006412,
-    "outputTokens": 114308894,
-    "cacheReadTokens": 22658808210,
-    "cacheCreationTokens": 419795694
+    "inputTokens": 1007030,
+    "outputTokens": 116664466,
+    "cacheReadTokens": 22977160606,
+    "cacheCreationTokens": 425903863
   },
   "toolUsage": {
-    "Bash": 38087,
-    "Read": 9840,
-    "ToolSearch": 1228,
-    "mcp__t3-code__link_pull_request": 160,
-    "mcp__t3-code__watch_pull_request": 188,
+    "Read": 9874,
+    "Bash": 38745,
+    "Write": 3490,
+    "ToolSearch": 1253,
+    "TaskStop": 124,
+    "Skill": 110,
+    "mcp__t3-code__t3_background_wait": 570,
+    "mcp__t3-code__link_pull_request": 168,
+    "mcp__t3-code__html_preview": 27,
+    "mcp__t3-code__html_render": 10,
+    "mcp__t3-code__watch_pull_request": 197,
+    "mcp__t3-code__ci_logs": 33,
+    "mcp__t3-code__pull_request_read": 100,
+    "mcp__t3-code__pull_request_update": 29,
+    "mcp__t3-code__pull_request_merge": 73,
+    "mcp__t3-code__pull_request_list": 16,
+    "Edit": 3531,
     "mcp__t3-code__t3_thread_list": 20,
-    "mcp__t3-code__pull_request_list": 2,
     "mcp__t3-code__t3_thread_read": 62,
     "mcp__t3-code__t3_thread_send": 164,
-    "mcp__t3-code__t3_background_wait": 558,
-    "Edit": 3527,
     "mcp__t3-code__pull_request_create": 8,
-    "mcp__t3-code__pull_request_read": 94,
-    "mcp__t3-code__pull_request_merge": 66,
-    "Write": 3452,
-    "mcp__t3-code__ci_logs": 29,
     "mcp__t3-code__link_pull_requests": 28,
     "mcp__t3-code__unwatch_pull_request": 76,
     "mcp__playwright__browser_resize": 13,
     "mcp__playwright__browser_navigate": 19,
     "Artifact": 102,
-    "Skill": 104,
     "mcp__playwright__browser_take_screenshot": 2,
     "Agent": 582,
-    "Glob": 178,
-    "Grep": 369,
+    "Glob": 172,
+    "Grep": 331,
     "mcp__diffviz-browser__browser_resize": 5,
     "mcp__diffviz-browser__browser_navigate": 7,
     "mcp__t3-code__send_to_user": 17,
-    "TaskStop": 120,
     "mcp__claude_ai_Slack__slack_read_thread": 21,
     "mcp__production-postgres-readonly__execute_sql": 363,
-    "mcp__t3-code__html_preview": 21,
     "WebFetch": 324,
     "mcp__t3-code__pull_request_respond": 189,
     "mcp__t3-code__schedule_task": 9,
@@ -9047,7 +9018,6 @@
     "mcp__claude_ai_Slack__slack_send_message_draft": 11,
     "mcp__t3-code__ci_rerun": 23,
     "mcp__claude_ai_Slack__slack_read_file": 6,
-    "mcp__t3-code__pull_request_update": 23,
     "mcp__playwright__browser_run_code_unsafe": 2,
     "mcp__playwright__browser_snapshot": 2,
     "SendMessage": 694,
@@ -9076,7 +9046,6 @@
     "mcp__t3-code__preview_resize": 14,
     "Monitor": 66,
     "mcp__t3-code__t3_thread_search": 1,
-    "mcp__t3-code__html_render": 7,
     "mcp__context7__resolve-library-id": 3,
     "mcp__context7__query-docs": 3,
     "mcp__t3-code__t3_project_list": 3,
