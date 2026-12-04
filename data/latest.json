@@ -1,18 +1,36 @@
 {
-  "generatedAt": "2026-12-04T17:00:16.753Z",
+  "generatedAt": "2026-12-04T21:00:18.113Z",
   "username": "jaobrown",
   "summary": {
-    "totalSessions": 1173,
-    "totalDurationMs": 6006682054,
-    "totalTokens": 24273567130,
+    "totalSessions": 1176,
+    "totalDurationMs": 6026561891,
+    "totalTokens": 24310965911,
     "projectCount": 537
   },
   "projects": [
     {
       "projectName": "top secret",
-      "totalSessions": 319,
-      "totalDurationMs": 3692159631,
+      "totalSessions": 322,
+      "totalDurationMs": 3692973961,
       "sessions": [
+        {
+          "id": "a21ba474-0421-4291-af65-987aa29b765c",
+          "title": "**********",
+          "timestamp": "2026-12-04T20:36:13.949Z",
+          "totalDurationMs": 60710
+        },
+        {
+          "id": "c37281a8-71cd-4b30-95d3-0a574a9faa5a",
+          "title": "**********",
+          "timestamp": "2026-12-04T19:49:07.293Z",
+          "totalDurationMs": 402431
+        },
+        {
+          "id": "743d8328-0b76-4a44-9f15-0a22654ab9e4",
+          "title": "**********",
+          "timestamp": "2026-12-04T19:40:29.071Z",
+          "totalDurationMs": 351189
+        },
         {
           "id": "a7fe8880-ce08-4dc7-a945-8112b91c1d57",
           "title": "**********",
@@ -1206,13 +1224,13 @@
     {
       "projectName": "untitled-canvas-fd70",
       "totalSessions": 2,
-      "totalDurationMs": 78498750,
+      "totalDurationMs": 97564257,
       "sessions": [
         {
           "id": "b4893a79-c7dd-4242-acb0-a08631203e59",
           "title": null,
           "timestamp": "2026-12-03T17:54:09.584Z",
-          "totalDurationMs": 75745963
+          "totalDurationMs": 94811470
         },
         {
           "id": "2dfcb7ab-6291-4858-90c1-057c3d4f31e7",
@@ -8965,9 +8983,13 @@
     }
   ],
   "activity": {
+    "2026-12-04": {
+      "sessions": 3,
+      "durationMs": 814330
+    },
     "2026-12-03": {
       "sessions": 39,
-      "durationMs": 98976265
+      "durationMs": 118041772
     },
     "2026-12-02": {
       "sessions": 8,
@@ -9159,15 +9181,15 @@
     }
   },
   "tokenUsage": {
-    "inputTokens": 1014800,
-    "outputTokens": 121369437,
-    "cacheReadTokens": 23705819288,
-    "cacheCreationTokens": 445363605
+    "inputTokens": 1015188,
+    "outputTokens": 121539539,
+    "cacheReadTokens": 23741407569,
+    "cacheCreationTokens": 447003615
   },
   "toolUsage": {
-    "Read": 10325,
-    "Bash": 40345,
-    "ToolSearch": 1308,
+    "Read": 10367,
+    "Bash": 40490,
+    "ToolSearch": 1309,
     "mcp__t3-code__link_pull_request": 185,
     "mcp__t3-code__t3_background_wait": 592,
     "mcp__t3-code__watch_pull_request": 219,
@@ -9332,14 +9354,15 @@
     "mcp__e038b537-e170-4c2e-904f-1d72b8aa51d3__slack_read_file": 7,
     "mcp__e038b537-e170-4c2e-904f-1d72b8aa51d3__slack_search_public_and_private": 3,
     "mcp__ccd_session_mgmt__list_sessions": 1,
-    "mcp__canvas__media_budget": 144,
+    "mcp__canvas__media_budget": 147,
     "mcp__contra-studio-app__studio_propose_run": 16,
     "mcp__contra-studio-app__studio_approve_run": 15,
-    "mcp__contra-studio-app__studio_run_model": 8,
+    "mcp__contra-studio-app__studio_run_model": 9,
+    "mcp__contra-studio-app__studio_approve_task_budget": 37,
+    "mcp__contra-studio-app__studio_approve_budget_run": 51,
     "node_screenshot": 6,
     "mcp__contra-studio-app__studio_list_models": 47,
     "mcp__contra-studio-app__studio_create_workflow": 49,
-    "mcp__contra-studio-app__studio_approve_task_budget": 36,
     "mcp__canvas__studio_search_references": 3,
     "mcp__contra-studio-app__studio_get_generation": 110,
     "mcp__canvas__canvas_add_asset": 138,
@@ -9349,7 +9372,6 @@
     "mcp__canvas__pin_ask": 12,
     "mcp__canvas__canvas_transfer": 13,
     "mcp__contra-studio-app__studio_quote_image": 32,
-    "mcp__contra-studio-app__studio_approve_budget_run": 49,
     "mcp__contra-studio-app__studio_generate_image": 46,
     "canvas_read": 2,
     "design_guide": 2,
