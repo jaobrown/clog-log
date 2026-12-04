@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-04T13:04:28.523Z",
+  "generatedAt": "2026-12-04T17:00:16.753Z",
   "username": "jaobrown",
   "summary": {
     "totalSessions": 1173,
-    "totalDurationMs": 5931078117,
-    "totalTokens": 24272315006,
+    "totalDurationMs": 6006682054,
+    "totalTokens": 24273567130,
     "projectCount": 537
   },
   "projects": [
@@ -1204,6 +1204,25 @@
       ]
     },
     {
+      "projectName": "untitled-canvas-fd70",
+      "totalSessions": 2,
+      "totalDurationMs": 78498750,
+      "sessions": [
+        {
+          "id": "b4893a79-c7dd-4242-acb0-a08631203e59",
+          "title": null,
+          "timestamp": "2026-12-03T17:54:09.584Z",
+          "totalDurationMs": 75745963
+        },
+        {
+          "id": "2dfcb7ab-6291-4858-90c1-057c3d4f31e7",
+          "title": null,
+          "timestamp": "2026-12-03T15:22:07.510Z",
+          "totalDurationMs": 2752787
+        }
+      ]
+    },
+    {
       "projectName": "untitled-canvas-96fd",
       "totalSessions": 4,
       "totalDurationMs": 76730077,
@@ -1859,25 +1878,6 @@
           "title": null,
           "timestamp": "2026-07-24T19:01:26.991Z",
           "totalDurationMs": 3096163
-        }
-      ]
-    },
-    {
-      "projectName": "untitled-canvas-fd70",
-      "totalSessions": 2,
-      "totalDurationMs": 2894813,
-      "sessions": [
-        {
-          "id": "b4893a79-c7dd-4242-acb0-a08631203e59",
-          "title": null,
-          "timestamp": "2026-12-03T17:54:09.584Z",
-          "totalDurationMs": 142026
-        },
-        {
-          "id": "2dfcb7ab-6291-4858-90c1-057c3d4f31e7",
-          "title": null,
-          "timestamp": "2026-12-03T15:22:07.510Z",
-          "totalDurationMs": 2752787
         }
       ]
     },
@@ -8967,7 +8967,7 @@
   "activity": {
     "2026-12-03": {
       "sessions": 39,
-      "durationMs": 23372328
+      "durationMs": 98976265
     },
     "2026-12-02": {
       "sessions": 8,
@@ -9159,10 +9159,10 @@
     }
   },
   "tokenUsage": {
-    "inputTokens": 1014776,
-    "outputTokens": 121363797,
-    "cacheReadTokens": 23705184321,
-    "cacheCreationTokens": 444752112
+    "inputTokens": 1014800,
+    "outputTokens": 121369437,
+    "cacheReadTokens": 23705819288,
+    "cacheCreationTokens": 445363605
   },
   "toolUsage": {
     "Read": 10325,
@@ -9294,10 +9294,10 @@
     "mcp__e038b537-e170-4c2e-904f-1d72b8aa51d3__slack_search_public": 2,
     "mcp__canvas__canvas_read": 274,
     "mcp__canvas__canvas_draw": 11,
-    "mcp__canvas__node_screenshot": 1883,
+    "mcp__canvas__node_screenshot": 1891,
     "mcp__canvas__design_guide": 420,
     "mcp__canvas__canvas_screenshot": 54,
-    "mcp__canvas__canvas_flag": 176,
+    "mcp__canvas__canvas_flag": 177,
     "mcp__canvas__canvas_arrange": 26,
     "mcp__canvas__pin_resolve": 308,
     "mcp__ccd_session__dismiss_task": 2,
@@ -9332,20 +9332,20 @@
     "mcp__e038b537-e170-4c2e-904f-1d72b8aa51d3__slack_read_file": 7,
     "mcp__e038b537-e170-4c2e-904f-1d72b8aa51d3__slack_search_public_and_private": 3,
     "mcp__ccd_session_mgmt__list_sessions": 1,
-    "mcp__canvas__media_budget": 142,
-    "mcp__canvas__media_ask": 31,
-    "mcp__contra-studio-app__studio_create_workflow": 49,
+    "mcp__canvas__media_budget": 144,
+    "mcp__contra-studio-app__studio_propose_run": 16,
+    "mcp__contra-studio-app__studio_approve_run": 15,
+    "mcp__contra-studio-app__studio_run_model": 8,
+    "node_screenshot": 6,
     "mcp__contra-studio-app__studio_list_models": 47,
+    "mcp__contra-studio-app__studio_create_workflow": 49,
     "mcp__contra-studio-app__studio_approve_task_budget": 36,
-    "mcp__contra-studio-app__studio_create_upload": 2,
-    "mcp__contra-studio-app__studio_finalize_upload": 1,
-    "mcp__contra-studio-app__studio_propose_run": 15,
-    "mcp__contra-studio-app__studio_approve_run": 14,
-    "mcp__contra-studio-app__studio_run_model": 7,
+    "mcp__canvas__studio_search_references": 3,
     "mcp__contra-studio-app__studio_get_generation": 110,
     "mcp__canvas__canvas_add_asset": 138,
-    "node_screenshot": 6,
-    "mcp__canvas__studio_search_references": 3,
+    "mcp__canvas__media_ask": 31,
+    "mcp__contra-studio-app__studio_create_upload": 2,
+    "mcp__contra-studio-app__studio_finalize_upload": 1,
     "mcp__canvas__pin_ask": 12,
     "mcp__canvas__canvas_transfer": 13,
     "mcp__contra-studio-app__studio_quote_image": 32,
