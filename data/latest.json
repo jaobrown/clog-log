@@ -1,23 +1,35 @@
 {
-  "generatedAt": "2026-12-03T21:00:17.700Z",
+  "generatedAt": "2026-12-04T13:04:28.523Z",
   "username": "jaobrown",
   "summary": {
-    "totalSessions": 1171,
-    "totalDurationMs": 5920514385,
-    "totalTokens": 24217861274,
+    "totalSessions": 1173,
+    "totalDurationMs": 5931078117,
+    "totalTokens": 24272315006,
     "projectCount": 537
   },
   "projects": [
     {
       "projectName": "top secret",
-      "totalSessions": 317,
-      "totalDurationMs": 3681595899,
+      "totalSessions": 319,
+      "totalDurationMs": 3692159631,
       "sessions": [
+        {
+          "id": "a7fe8880-ce08-4dc7-a945-8112b91c1d57",
+          "title": "**********",
+          "timestamp": "2026-12-03T22:52:23.131Z",
+          "totalDurationMs": 31423
+        },
+        {
+          "id": "c7d2f8d4-4d3f-4e61-a4bc-b5d3388800cc",
+          "title": "**********",
+          "timestamp": "2026-12-03T22:36:15.182Z",
+          "totalDurationMs": 37943
+        },
         {
           "id": "493252a5-a99f-470f-9e9b-05922b7d2143",
           "title": "**********",
           "timestamp": "2026-12-03T20:38:49.913Z",
-          "totalDurationMs": 978557
+          "totalDurationMs": 11472923
         },
         {
           "id": "16e885cc-854f-4572-ac5e-d5cae2d2ca13",
@@ -8954,8 +8966,8 @@
   ],
   "activity": {
     "2026-12-03": {
-      "sessions": 37,
-      "durationMs": 12808596
+      "sessions": 39,
+      "durationMs": 23372328
     },
     "2026-12-02": {
       "sessions": 8,
@@ -9147,21 +9159,22 @@
     }
   },
   "tokenUsage": {
-    "inputTokens": 1014276,
-    "outputTokens": 121277405,
-    "cacheReadTokens": 23651505550,
-    "cacheCreationTokens": 444064043
+    "inputTokens": 1014776,
+    "outputTokens": 121363797,
+    "cacheReadTokens": 23705184321,
+    "cacheCreationTokens": 444752112
   },
   "toolUsage": {
-    "Bash": 40246,
-    "Read": 10299,
-    "ToolSearch": 1306,
-    "mcp__t3-code__link_pull_request": 183,
-    "mcp__t3-code__t3_background_wait": 591,
+    "Read": 10325,
+    "Bash": 40345,
+    "ToolSearch": 1308,
+    "mcp__t3-code__link_pull_request": 185,
+    "mcp__t3-code__t3_background_wait": 592,
+    "mcp__t3-code__watch_pull_request": 219,
+    "AskUserQuestion": 21,
     "Write": 3596,
     "Edit": 3617,
     "mcp__t3-code__pull_request_merge": 85,
-    "mcp__t3-code__watch_pull_request": 214,
     "mcp__t3-code__unwatch_pull_request": 85,
     "Skill": 112,
     "Artifact": 104,
@@ -9212,7 +9225,6 @@
     "mcp__t3-code__preview_navigate": 23,
     "mcp__t3-code__preview_find": 1,
     "mcp__t3-code__t3_preview_close": 6,
-    "AskUserQuestion": 20,
     "mcp__exa__web_search_exa": 194,
     "mcp__t3-code__orchestrator_capabilities": 16,
     "mcp__t3-code__delegate_task": 181,
