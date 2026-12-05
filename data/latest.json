@@ -1,18 +1,30 @@
 {
-  "generatedAt": "2026-12-05T13:00:17.009Z",
+  "generatedAt": "2026-12-05T17:00:17.373Z",
   "username": "jaobrown",
   "summary": {
-    "totalSessions": 1035,
-    "totalDurationMs": 5994938813,
-    "totalTokens": 24309158248,
+    "totalSessions": 1037,
+    "totalDurationMs": 5999771460,
+    "totalTokens": 24377143048,
     "projectCount": 447
   },
   "projects": [
     {
       "projectName": "top secret",
-      "totalSessions": 337,
-      "totalDurationMs": 3710504765,
+      "totalSessions": 339,
+      "totalDurationMs": 3715337412,
       "sessions": [
+        {
+          "id": "e27446d8-0e9c-4532-a7d5-1aca181311b1",
+          "title": "**********",
+          "timestamp": "2026-12-05T14:55:13.623Z",
+          "totalDurationMs": 2159220
+        },
+        {
+          "id": "73fcf210-4ce5-4370-a4b6-03de6922aeb8",
+          "title": "**********",
+          "timestamp": "2026-12-05T14:55:04.540Z",
+          "totalDurationMs": 2673427
+        },
         {
           "id": "2e3a4db0-624c-4e25-806e-57a82153fb54",
           "title": "**********",
@@ -7508,8 +7520,8 @@
   ],
   "activity": {
     "2026-12-05": {
-      "sessions": 15,
-      "durationMs": 17530804
+      "sessions": 17,
+      "durationMs": 22363451
     },
     "2026-12-04": {
       "sessions": 3,
@@ -7701,18 +7713,18 @@
     }
   },
   "tokenUsage": {
-    "inputTokens": 1011224,
-    "outputTokens": 108901926,
-    "cacheReadTokens": 23779985918,
-    "cacheCreationTokens": 419259180
+    "inputTokens": 1011900,
+    "outputTokens": 109592307,
+    "cacheReadTokens": 23845199174,
+    "cacheCreationTokens": 421339667
   },
   "toolUsage": {
-    "Bash": 40877,
-    "Read": 8332,
+    "Bash": 40994,
+    "Read": 8451,
+    "ToolSearch": 1315,
+    "mcp__t3-code__t3_background_wait": 597,
     "Edit": 3227,
     "Write": 2970,
-    "ToolSearch": 1310,
-    "mcp__t3-code__t3_background_wait": 593,
     "Skill": 114,
     "mcp__t3-code__link_pull_request": 185,
     "mcp__t3-code__watch_pull_request": 219,
