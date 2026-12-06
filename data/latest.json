@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-06T13:00:18.104Z",
+  "generatedAt": "2026-12-06T17:00:19.041Z",
   "username": "jaobrown",
   "summary": {
     "totalSessions": 993,
-    "totalDurationMs": 6025235187,
-    "totalTokens": 24486734613,
+    "totalDurationMs": 6039652932,
+    "totalTokens": 24537893788,
     "projectCount": 394
   },
   "projects": [
     {
       "projectName": "top secret",
       "totalSessions": 348,
-      "totalDurationMs": 3747857530,
+      "totalDurationMs": 3762275275,
       "sessions": [
         {
           "id": "ae00bcc2-1490-4031-89c6-e9813fd6a0b3",
           "title": "**********",
           "timestamp": "2026-12-06T04:39:17.671Z",
-          "totalDurationMs": 30983711
+          "totalDurationMs": 45401456
         },
         {
           "id": "dc9cc432-6f03-4ae0-b49e-698419ada021",
@@ -6868,7 +6868,7 @@
   "activity": {
     "2026-12-06": {
       "sessions": 6,
-      "durationMs": 31044448
+      "durationMs": 45462193
     },
     "2026-12-05": {
       "sessions": 21,
@@ -7064,28 +7064,28 @@
     }
   },
   "tokenUsage": {
-    "inputTokens": 1012738,
-    "outputTokens": 108446610,
-    "cacheReadTokens": 23954990585,
-    "cacheCreationTokens": 422284680
+    "inputTokens": 1013220,
+    "outputTokens": 108698952,
+    "cacheReadTokens": 24005101649,
+    "cacheCreationTokens": 423079967
   },
   "toolUsage": {
-    "Bash": 41435,
-    "Read": 8328,
+    "Bash": 41539,
+    "Read": 8335,
     "Agent": 651,
-    "ToolSearch": 1325,
+    "ToolSearch": 1327,
     "WebSearch": 209,
     "mcp__exa__web_fetch_exa": 33,
     "Skill": 115,
     "Artifact": 106,
-    "mcp__context7__resolve-library-id": 4,
-    "mcp__context7__query-docs": 4,
+    "mcp__context7__resolve-library-id": 6,
+    "mcp__context7__query-docs": 9,
     "Write": 2848,
-    "mcp__t3-code__orchestrator_capabilities": 17,
-    "mcp__t3-code__delegate_task": 185,
-    "Edit": 3203,
+    "mcp__t3-code__orchestrator_capabilities": 18,
+    "mcp__t3-code__delegate_task": 195,
+    "Edit": 3205,
     "mcp__t3-code__t3_thread_send": 165,
-    "mcp__t3-code__t3_background_wait": 599,
+    "mcp__t3-code__t3_background_wait": 601,
     "mcp__t3-code__link_pull_request": 187,
     "mcp__t3-code__watch_pull_request": 219,
     "AskUserQuestion": 21,
