@@ -1,23 +1,41 @@
 {
-  "generatedAt": "2026-12-06T17:00:19.041Z",
+  "generatedAt": "2026-12-06T21:00:18.571Z",
   "username": "jaobrown",
   "summary": {
-    "totalSessions": 993,
-    "totalDurationMs": 6039652932,
-    "totalTokens": 24537893788,
+    "totalSessions": 996,
+    "totalDurationMs": 6212758518,
+    "totalTokens": 25128098323,
     "projectCount": 394
   },
   "projects": [
     {
       "projectName": "top secret",
-      "totalSessions": 348,
-      "totalDurationMs": 3762275275,
+      "totalSessions": 351,
+      "totalDurationMs": 3935380861,
       "sessions": [
+        {
+          "id": "52499cf8-607e-4ab8-ae43-3a20cc102ad2",
+          "title": "**********",
+          "timestamp": "2026-12-06T04:39:17.671Z",
+          "totalDurationMs": 52809882
+        },
         {
           "id": "ae00bcc2-1490-4031-89c6-e9813fd6a0b3",
           "title": "**********",
           "timestamp": "2026-12-06T04:39:17.671Z",
-          "totalDurationMs": 45401456
+          "totalDurationMs": 59686011
+        },
+        {
+          "id": "be06c0f4-ab44-4cd1-b8ba-c1b8af12a754",
+          "title": "**********",
+          "timestamp": "2026-12-06T04:39:17.671Z",
+          "totalDurationMs": 47727774
+        },
+        {
+          "id": "bf121473-c76d-486b-9c30-b4fa9e83e5c9",
+          "title": "**********",
+          "timestamp": "2026-12-06T04:39:17.671Z",
+          "totalDurationMs": 58283375
         },
         {
           "id": "dc9cc432-6f03-4ae0-b49e-698419ada021",
@@ -6867,8 +6885,8 @@
   ],
   "activity": {
     "2026-12-06": {
-      "sessions": 6,
-      "durationMs": 45462193
+      "sessions": 9,
+      "durationMs": 218567779
     },
     "2026-12-05": {
       "sessions": 21,
@@ -7064,47 +7082,48 @@
     }
   },
   "tokenUsage": {
-    "inputTokens": 1013220,
-    "outputTokens": 108698952,
-    "cacheReadTokens": 24005101649,
-    "cacheCreationTokens": 423079967
+    "inputTokens": 1018706,
+    "outputTokens": 112050439,
+    "cacheReadTokens": 24580305881,
+    "cacheCreationTokens": 434723297
   },
   "toolUsage": {
-    "Bash": 41539,
-    "Read": 8335,
-    "Agent": 651,
-    "ToolSearch": 1327,
-    "WebSearch": 209,
-    "mcp__exa__web_fetch_exa": 33,
-    "Skill": 115,
-    "Artifact": 106,
-    "mcp__context7__resolve-library-id": 6,
-    "mcp__context7__query-docs": 9,
-    "Write": 2848,
-    "mcp__t3-code__orchestrator_capabilities": 18,
-    "mcp__t3-code__delegate_task": 195,
-    "Edit": 3205,
-    "mcp__t3-code__t3_thread_send": 165,
-    "mcp__t3-code__t3_background_wait": 601,
-    "mcp__t3-code__link_pull_request": 187,
+    "Bash": 42662,
+    "Read": 8463,
+    "Agent": 660,
+    "ToolSearch": 1368,
+    "WebSearch": 223,
+    "mcp__exa__web_fetch_exa": 38,
+    "Skill": 118,
+    "Artifact": 112,
+    "mcp__context7__resolve-library-id": 15,
+    "mcp__context7__query-docs": 21,
+    "Write": 2882,
+    "mcp__t3-code__orchestrator_capabilities": 24,
+    "mcp__t3-code__delegate_task": 216,
+    "Edit": 3249,
+    "mcp__t3-code__t3_thread_send": 171,
+    "mcp__t3-code__t3_background_wait": 635,
+    "mcp__t3-code__link_pull_request": 198,
+    "mcp__t3-code__pull_request_create": 14,
+    "mcp__t3-code__pull_request_read": 130,
+    "mcp__t3-code__t3_thread_read": 69,
+    "mcp__t3-code__unlink_pull_request": 2,
+    "mcp__t3-code__html_preview": 28,
+    "mcp__t3-code__html_render": 11,
     "mcp__t3-code__watch_pull_request": 219,
     "AskUserQuestion": 21,
     "mcp__t3-code__pull_request_merge": 85,
     "mcp__t3-code__unwatch_pull_request": 85,
-    "mcp__t3-code__pull_request_create": 9,
     "mcp__t3-code__ci_logs": 40,
-    "mcp__t3-code__pull_request_read": 128,
     "mcp__t3-code__send_to_user": 23,
     "mcp__t3-code__pull_request_update": 39,
     "mcp__t3-code__ci_rerun": 26,
     "mcp__t3-code__pull_request_respond": 204,
     "TaskStop": 126,
     "SendMessage": 696,
-    "mcp__t3-code__html_preview": 27,
-    "mcp__t3-code__html_render": 10,
     "mcp__t3-code__pull_request_list": 16,
     "mcp__t3-code__t3_thread_list": 20,
-    "mcp__t3-code__t3_thread_read": 62,
     "mcp__t3-code__link_pull_requests": 28,
     "mcp__playwright__browser_resize": 13,
     "mcp__playwright__browser_navigate": 19,
