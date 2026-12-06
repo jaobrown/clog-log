@@ -1,18 +1,36 @@
 {
-  "generatedAt": "2026-12-05T21:00:17.994Z",
+  "generatedAt": "2026-12-06T13:00:18.104Z",
   "username": "jaobrown",
   "summary": {
-    "totalSessions": 989,
-    "totalDurationMs": 5994396808,
-    "totalTokens": 24378021543,
-    "projectCount": 395
+    "totalSessions": 993,
+    "totalDurationMs": 6025235187,
+    "totalTokens": 24486734613,
+    "projectCount": 394
   },
   "projects": [
     {
       "projectName": "top secret",
-      "totalSessions": 343,
-      "totalDurationMs": 3716813082,
+      "totalSessions": 348,
+      "totalDurationMs": 3747857530,
       "sessions": [
+        {
+          "id": "ae00bcc2-1490-4031-89c6-e9813fd6a0b3",
+          "title": "**********",
+          "timestamp": "2026-12-06T04:39:17.671Z",
+          "totalDurationMs": 30983711
+        },
+        {
+          "id": "dc9cc432-6f03-4ae0-b49e-698419ada021",
+          "title": "**********",
+          "timestamp": "2026-12-06T03:20:47.301Z",
+          "totalDurationMs": 30328
+        },
+        {
+          "id": "6c992c84-e212-4cfc-92db-42a6f47f9de9",
+          "title": "**********",
+          "timestamp": "2026-12-06T03:18:41.024Z",
+          "totalDurationMs": 30409
+        },
         {
           "id": "d27a6d00-ae75-4e88-9816-b54e6af4d2a5",
           "title": "**********",
@@ -984,12 +1002,6 @@
           "title": "**********",
           "timestamp": "2026-11-10T14:49:36.191Z",
           "totalDurationMs": 5250
-        },
-        {
-          "id": "b72cfc80-9cdc-4d9e-9346-d8e57d26bc80",
-          "title": "**********",
-          "timestamp": "2026-11-05T23:56:31.944Z",
-          "totalDurationMs": 0
         },
         {
           "id": "1beb0e87-85b2-457c-bc55-dd582a76c08b",
@@ -2351,19 +2363,6 @@
           "title": null,
           "timestamp": "2026-11-14T19:52:16.502Z",
           "totalDurationMs": 212329
-        }
-      ]
-    },
-    {
-      "projectName": "claude-review",
-      "totalSessions": 1,
-      "totalDurationMs": 206069,
-      "sessions": [
-        {
-          "id": "4fde6b74-d958-4efe-bcde-0c93234c92d4",
-          "title": null,
-          "timestamp": "2026-11-05T19:52:43.926Z",
-          "totalDurationMs": 206069
         }
       ]
     },
@@ -6867,6 +6866,10 @@
     }
   ],
   "activity": {
+    "2026-12-06": {
+      "sessions": 6,
+      "durationMs": 31044448
+    },
     "2026-12-05": {
       "sessions": 21,
       "durationMs": 23839121
@@ -6950,10 +6953,6 @@
     "2026-11-10": {
       "sessions": 84,
       "durationMs": 393960941
-    },
-    "2026-11-05": {
-      "sessions": 4,
-      "durationMs": 529158
     },
     "2026-10-15": {
       "sessions": 3,
@@ -7043,6 +7042,10 @@
       "sessions": 138,
       "durationMs": 77128342
     },
+    "2026-11-05": {
+      "sessions": 2,
+      "durationMs": 323089
+    },
     "2026-11-02": {
       "sessions": 2,
       "durationMs": 518627
@@ -7061,25 +7064,33 @@
     }
   },
   "tokenUsage": {
-    "inputTokens": 1011324,
-    "outputTokens": 107824520,
-    "cacheReadTokens": 23849898590,
-    "cacheCreationTokens": 419287109
+    "inputTokens": 1012738,
+    "outputTokens": 108446610,
+    "cacheReadTokens": 23954990585,
+    "cacheCreationTokens": 422284680
   },
   "toolUsage": {
-    "Bash": 41027,
-    "Read": 8307,
-    "Write": 2842,
-    "ToolSearch": 1315,
-    "mcp__t3-code__t3_background_wait": 597,
-    "Edit": 3199,
-    "Skill": 114,
-    "mcp__t3-code__link_pull_request": 185,
+    "Bash": 41435,
+    "Read": 8328,
+    "Agent": 651,
+    "ToolSearch": 1325,
+    "WebSearch": 209,
+    "mcp__exa__web_fetch_exa": 33,
+    "Skill": 115,
+    "Artifact": 106,
+    "mcp__context7__resolve-library-id": 4,
+    "mcp__context7__query-docs": 4,
+    "Write": 2848,
+    "mcp__t3-code__orchestrator_capabilities": 17,
+    "mcp__t3-code__delegate_task": 185,
+    "Edit": 3203,
+    "mcp__t3-code__t3_thread_send": 165,
+    "mcp__t3-code__t3_background_wait": 599,
+    "mcp__t3-code__link_pull_request": 187,
     "mcp__t3-code__watch_pull_request": 219,
     "AskUserQuestion": 21,
     "mcp__t3-code__pull_request_merge": 85,
     "mcp__t3-code__unwatch_pull_request": 85,
-    "Artifact": 104,
     "mcp__t3-code__pull_request_create": 9,
     "mcp__t3-code__ci_logs": 40,
     "mcp__t3-code__pull_request_read": 128,
@@ -7088,14 +7099,12 @@
     "mcp__t3-code__ci_rerun": 26,
     "mcp__t3-code__pull_request_respond": 204,
     "TaskStop": 126,
-    "Agent": 645,
     "SendMessage": 696,
     "mcp__t3-code__html_preview": 27,
     "mcp__t3-code__html_render": 10,
     "mcp__t3-code__pull_request_list": 16,
     "mcp__t3-code__t3_thread_list": 20,
     "mcp__t3-code__t3_thread_read": 62,
-    "mcp__t3-code__t3_thread_send": 164,
     "mcp__t3-code__link_pull_requests": 28,
     "mcp__playwright__browser_resize": 13,
     "mcp__playwright__browser_navigate": 19,
@@ -7108,7 +7117,6 @@
     "mcp__production-postgres-readonly__execute_sql": 363,
     "WebFetch": 324,
     "mcp__t3-code__schedule_task": 9,
-    "WebSearch": 203,
     "mcp__t3-code__request_secret": 17,
     "mcp__t3-code__t3_thread_wait": 24,
     "mcp__t3-code__delete_scheduled_task": 1,
@@ -7128,10 +7136,7 @@
     "mcp__t3-code__preview_find": 1,
     "mcp__t3-code__t3_preview_close": 6,
     "mcp__exa__web_search_exa": 194,
-    "mcp__t3-code__orchestrator_capabilities": 16,
-    "mcp__t3-code__delegate_task": 181,
     "mcp__claude_ai_Slack__slack_search_channels": 6,
-    "mcp__exa__web_fetch_exa": 32,
     "PushNotification": 3,
     "mcp__t3-code__task_status": 14,
     "mcp__production-postgres-readonly__list_tables": 11,
@@ -7142,8 +7147,6 @@
     "mcp__t3-code__preview_resize": 14,
     "Monitor": 66,
     "mcp__t3-code__t3_thread_search": 1,
-    "mcp__context7__resolve-library-id": 3,
-    "mcp__context7__query-docs": 3,
     "mcp__t3-code__t3_project_list": 3,
     "mcp__t3-code__t3_project_create": 2,
     "ListAgents": 2,
