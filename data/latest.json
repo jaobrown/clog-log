@@ -1,18 +1,24 @@
 {
-  "generatedAt": "2026-12-06T21:00:18.571Z",
+  "generatedAt": "2026-12-07T13:19:45.637Z",
   "username": "jaobrown",
   "summary": {
-    "totalSessions": 996,
-    "totalDurationMs": 6212758518,
-    "totalTokens": 25128098323,
+    "totalSessions": 1004,
+    "totalDurationMs": 6364768133,
+    "totalTokens": 25627215797,
     "projectCount": 394
   },
   "projects": [
     {
       "projectName": "top secret",
-      "totalSessions": 351,
-      "totalDurationMs": 3935380861,
+      "totalSessions": 359,
+      "totalDurationMs": 4087390476,
       "sessions": [
+        {
+          "id": "bc8a4220-b8d9-4d40-bb4f-11e1b345fd63",
+          "title": "**********",
+          "timestamp": "2026-12-07T02:21:09.189Z",
+          "totalDurationMs": 1959802
+        },
         {
           "id": "52499cf8-607e-4ab8-ae43-3a20cc102ad2",
           "title": "**********",
@@ -20,10 +26,16 @@
           "totalDurationMs": 52809882
         },
         {
+          "id": "9668c939-9bf3-4476-b940-a7cc648ec0d0",
+          "title": "**********",
+          "timestamp": "2026-12-06T04:39:17.671Z",
+          "totalDurationMs": 60641455
+        },
+        {
           "id": "ae00bcc2-1490-4031-89c6-e9813fd6a0b3",
           "title": "**********",
           "timestamp": "2026-12-06T04:39:17.671Z",
-          "totalDurationMs": 59686011
+          "totalDurationMs": 92819376
         },
         {
           "id": "be06c0f4-ab44-4cd1-b8ba-c1b8af12a754",
@@ -35,7 +47,7 @@
           "id": "bf121473-c76d-486b-9c30-b4fa9e83e5c9",
           "title": "**********",
           "timestamp": "2026-12-06T04:39:17.671Z",
-          "totalDurationMs": 58283375
+          "totalDurationMs": 114558368
         },
         {
           "id": "dc9cc432-6f03-4ae0-b49e-698419ada021",
@@ -6884,9 +6896,13 @@
     }
   ],
   "activity": {
+    "2026-12-07": {
+      "sessions": 4,
+      "durationMs": 1959802
+    },
     "2026-12-06": {
-      "sessions": 9,
-      "durationMs": 218567779
+      "sessions": 13,
+      "durationMs": 368617592
     },
     "2026-12-05": {
       "sessions": 21,
@@ -7082,44 +7098,47 @@
     }
   },
   "tokenUsage": {
-    "inputTokens": 1018706,
-    "outputTokens": 112050439,
-    "cacheReadTokens": 24580305881,
-    "cacheCreationTokens": 434723297
+    "inputTokens": 1023598,
+    "outputTokens": 114472039,
+    "cacheReadTokens": 25066779605,
+    "cacheCreationTokens": 444940555
   },
   "toolUsage": {
-    "Bash": 42662,
-    "Read": 8463,
-    "Agent": 660,
-    "ToolSearch": 1368,
-    "WebSearch": 223,
-    "mcp__exa__web_fetch_exa": 38,
-    "Skill": 118,
-    "Artifact": 112,
-    "mcp__context7__resolve-library-id": 15,
-    "mcp__context7__query-docs": 21,
-    "Write": 2882,
-    "mcp__t3-code__orchestrator_capabilities": 24,
-    "mcp__t3-code__delegate_task": 216,
-    "Edit": 3249,
-    "mcp__t3-code__t3_thread_send": 171,
-    "mcp__t3-code__t3_background_wait": 635,
-    "mcp__t3-code__link_pull_request": 198,
-    "mcp__t3-code__pull_request_create": 14,
-    "mcp__t3-code__pull_request_read": 130,
-    "mcp__t3-code__t3_thread_read": 69,
+    "ToolSearch": 1415,
+    "Skill": 125,
+    "mcp__claude_ai_Slack__slack_read_channel": 28,
+    "Bash": 43834,
+    "Read": 8640,
+    "mcp__claude_ai_Slack__slack_search_public_and_private": 17,
+    "Agent": 672,
+    "mcp__t3-code__html_preview": 34,
+    "mcp__t3-code__html_render": 14,
+    "mcp__local-postgres__query": 6,
+    "WebSearch": 229,
+    "mcp__exa__web_fetch_exa": 42,
+    "Artifact": 114,
+    "mcp__context7__resolve-library-id": 18,
+    "mcp__context7__query-docs": 25,
+    "Write": 2893,
+    "mcp__t3-code__orchestrator_capabilities": 26,
+    "mcp__t3-code__delegate_task": 225,
+    "Edit": 3260,
+    "mcp__t3-code__t3_thread_send": 172,
+    "mcp__t3-code__t3_background_wait": 661,
+    "mcp__t3-code__link_pull_request": 200,
+    "mcp__t3-code__pull_request_create": 15,
+    "mcp__t3-code__pull_request_read": 141,
+    "mcp__t3-code__pull_request_update": 44,
+    "mcp__t3-code__watch_pull_request": 222,
+    "mcp__t3-code__pull_request_respond": 209,
+    "mcp__t3-code__pull_request_merge": 87,
+    "mcp__t3-code__t3_thread_read": 73,
     "mcp__t3-code__unlink_pull_request": 2,
-    "mcp__t3-code__html_preview": 28,
-    "mcp__t3-code__html_render": 11,
-    "mcp__t3-code__watch_pull_request": 219,
     "AskUserQuestion": 21,
-    "mcp__t3-code__pull_request_merge": 85,
     "mcp__t3-code__unwatch_pull_request": 85,
     "mcp__t3-code__ci_logs": 40,
     "mcp__t3-code__send_to_user": 23,
-    "mcp__t3-code__pull_request_update": 39,
     "mcp__t3-code__ci_rerun": 26,
-    "mcp__t3-code__pull_request_respond": 204,
     "TaskStop": 126,
     "SendMessage": 696,
     "mcp__t3-code__pull_request_list": 16,
@@ -7139,8 +7158,6 @@
     "mcp__t3-code__request_secret": 17,
     "mcp__t3-code__t3_thread_wait": 24,
     "mcp__t3-code__delete_scheduled_task": 1,
-    "mcp__claude_ai_Slack__slack_search_public_and_private": 13,
-    "mcp__claude_ai_Slack__slack_read_channel": 15,
     "mcp__claude_ai_Slack__slack_send_message_draft": 11,
     "mcp__claude_ai_Slack__slack_read_file": 6,
     "mcp__playwright__browser_run_code_unsafe": 2,
@@ -7171,7 +7188,6 @@
     "ListAgents": 2,
     "mcp__claude_ai_Slack__slack_search_public": 8,
     "bash": 2,
-    "mcp__local-postgres__query": 2,
     "mcp__ccd_turn__update_plan": 114,
     "mcp__Claude_Browser__preview_start": 16,
     "mcp__ccd_turn__wrap_up": 32,
