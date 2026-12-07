@@ -1,18 +1,24 @@
 {
-  "generatedAt": "2026-12-07T13:19:45.637Z",
+  "generatedAt": "2026-12-07T17:00:18.414Z",
   "username": "jaobrown",
   "summary": {
-    "totalSessions": 1004,
-    "totalDurationMs": 6364768133,
-    "totalTokens": 25627215797,
+    "totalSessions": 1005,
+    "totalDurationMs": 6394613980,
+    "totalTokens": 25636245478,
     "projectCount": 394
   },
   "projects": [
     {
       "projectName": "top secret",
-      "totalSessions": 359,
-      "totalDurationMs": 4087390476,
+      "totalSessions": 360,
+      "totalDurationMs": 4117236323,
       "sessions": [
+        {
+          "id": "6099c2c2-4536-4d5a-8433-c57b9c01ae47",
+          "title": "**********",
+          "timestamp": "2026-12-07T16:58:54.582Z",
+          "totalDurationMs": 75853
+        },
         {
           "id": "bc8a4220-b8d9-4d40-bb4f-11e1b345fd63",
           "title": "**********",
@@ -35,7 +41,7 @@
           "id": "ae00bcc2-1490-4031-89c6-e9813fd6a0b3",
           "title": "**********",
           "timestamp": "2026-12-06T04:39:17.671Z",
-          "totalDurationMs": 92819376
+          "totalDurationMs": 122589370
         },
         {
           "id": "be06c0f4-ab44-4cd1-b8ba-c1b8af12a754",
@@ -6897,12 +6903,12 @@
   ],
   "activity": {
     "2026-12-07": {
-      "sessions": 4,
-      "durationMs": 1959802
+      "sessions": 5,
+      "durationMs": 2035655
     },
     "2026-12-06": {
       "sessions": 13,
-      "durationMs": 368617592
+      "durationMs": 398387586
     },
     "2026-12-05": {
       "sessions": 21,
@@ -7098,17 +7104,17 @@
     }
   },
   "tokenUsage": {
-    "inputTokens": 1023598,
-    "outputTokens": 114472039,
-    "cacheReadTokens": 25066779605,
-    "cacheCreationTokens": 444940555
+    "inputTokens": 1023708,
+    "outputTokens": 114506199,
+    "cacheReadTokens": 25074752041,
+    "cacheCreationTokens": 445963530
   },
   "toolUsage": {
+    "Bash": 43888,
+    "Read": 8643,
     "ToolSearch": 1415,
     "Skill": 125,
     "mcp__claude_ai_Slack__slack_read_channel": 28,
-    "Bash": 43834,
-    "Read": 8640,
     "mcp__claude_ai_Slack__slack_search_public_and_private": 17,
     "Agent": 672,
     "mcp__t3-code__html_preview": 34,
@@ -7125,7 +7131,7 @@
     "Edit": 3260,
     "mcp__t3-code__t3_thread_send": 172,
     "mcp__t3-code__t3_background_wait": 661,
-    "mcp__t3-code__link_pull_request": 200,
+    "mcp__t3-code__link_pull_request": 202,
     "mcp__t3-code__pull_request_create": 15,
     "mcp__t3-code__pull_request_read": 141,
     "mcp__t3-code__pull_request_update": 44,
