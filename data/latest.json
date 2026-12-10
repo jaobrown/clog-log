@@ -1,18 +1,30 @@
 {
-  "generatedAt": "2026-12-09T21:00:49.097Z",
+  "generatedAt": "2026-12-10T13:00:29.966Z",
   "username": "jaobrown",
   "summary": {
-    "totalSessions": 1529,
-    "totalDurationMs": 8433396880,
-    "totalTokens": 35318869054,
-    "projectCount": 390
+    "totalSessions": 1530,
+    "totalDurationMs": 8616568594,
+    "totalTokens": 36016562865,
+    "projectCount": 383
   },
   "projects": [
     {
       "projectName": "top secret",
-      "totalSessions": 464,
-      "totalDurationMs": 5169370769,
+      "totalSessions": 478,
+      "totalDurationMs": 5269675408,
       "sessions": [
+        {
+          "id": "4bf00bc2-987a-42c9-b431-ad5cc9311341",
+          "title": "**********",
+          "timestamp": "2026-12-10T04:32:53.107Z",
+          "totalDurationMs": 436528
+        },
+        {
+          "id": "caed974f-2362-4275-ae47-e94b5057f2ad",
+          "title": "**********",
+          "timestamp": "2026-12-10T04:30:56.162Z",
+          "totalDurationMs": 158308
+        },
         {
           "id": "c687c7da-cee3-4533-bf77-7a30176c1cb5",
           "title": "**********",
@@ -23,13 +35,13 @@
           "id": "9a2fc2b5-8eb3-4124-9f8a-14cd2e5ac418",
           "title": "**********",
           "timestamp": "2026-12-09T20:02:30.393Z",
-          "totalDurationMs": 3865640
+          "totalDurationMs": 26586310
         },
         {
           "id": "b53ad085-c866-43d6-a490-db2b1dad44a8",
           "title": "**********",
           "timestamp": "2026-12-09T15:59:52.134Z",
-          "totalDurationMs": 18042557
+          "totalDurationMs": 27960689
         },
         {
           "id": "57e24e8e-53ba-4309-b7df-92abe6fe207f",
@@ -77,7 +89,7 @@
           "id": "95bf26f9-466e-40e3-ad9b-394cd759d157",
           "title": "**********",
           "timestamp": "2026-12-09T05:57:10.298Z",
-          "totalDurationMs": 54069834
+          "totalDurationMs": 121140835
         },
         {
           "id": "b96a1c2d-9a2d-4a48-927e-18d0a7db0200",
@@ -1640,19 +1652,19 @@
     {
       "projectName": "2026-12-08-xwap-delivery-kit-zip-t3-20906bdb",
       "totalSessions": 3,
-      "totalDurationMs": 243479458,
+      "totalDurationMs": 284378356,
       "sessions": [
         {
           "id": "0e874063-1a84-4d20-aeab-73447bc9361c",
           "title": null,
           "timestamp": "2026-12-08T16:06:48.732Z",
-          "totalDurationMs": 103832385
+          "totalDurationMs": 112044720
         },
         {
           "id": "1287e243-4c50-48a3-97f8-4a56e1a07287",
           "title": "Command Session (/model)",
           "timestamp": "2026-12-08T16:06:48.732Z",
-          "totalDurationMs": 97331848
+          "totalDurationMs": 130018411
         },
         {
           "id": "15e7c0db-93d1-4a8d-bff8-cba53a6ca52c",
@@ -1822,19 +1834,19 @@
     {
       "projectName": "298",
       "totalSessions": 13,
-      "totalDurationMs": 35462852,
+      "totalDurationMs": 42154344,
       "sessions": [
         {
           "id": "8c11da97-0eb4-40bc-ab0b-c93c61bf5ff6",
           "title": null,
           "timestamp": "2026-12-09T20:50:49.439Z",
-          "totalDurationMs": 515695
+          "totalDurationMs": 4337552
         },
         {
           "id": "313a5222-02a9-4949-8b41-a373f2b26632",
           "title": null,
           "timestamp": "2026-12-09T19:18:48.844Z",
-          "totalDurationMs": 5520401
+          "totalDurationMs": 8390036
         },
         {
           "id": "a32c0fbd-097c-468b-8d87-2c4048bd4a57",
@@ -1907,19 +1919,19 @@
     {
       "projectName": "284",
       "totalSessions": 11,
-      "totalDurationMs": 31768111,
+      "totalDurationMs": 36592623,
       "sessions": [
         {
           "id": "e22b3ef8-500c-4b61-aa74-36a629b2df34",
           "title": null,
           "timestamp": "2026-12-09T20:04:45.466Z",
-          "totalDurationMs": 3319832
+          "totalDurationMs": 6331946
         },
         {
           "id": "5eb8281b-164d-42c5-81ec-c1da9a016e64",
           "title": null,
           "timestamp": "2026-12-09T19:18:48.844Z",
-          "totalDurationMs": 5800758
+          "totalDurationMs": 7613156
         },
         {
           "id": "099700a9-a2a2-4dad-8b64-cdc2d11e2f53",
@@ -1974,6 +1986,79 @@
           "title": null,
           "timestamp": "2026-12-08T17:27:15.409Z",
           "totalDurationMs": 4850370
+        }
+      ]
+    },
+    {
+      "projectName": "312",
+      "totalSessions": 11,
+      "totalDurationMs": 32543156,
+      "sessions": [
+        {
+          "id": "634c03bc-6bf7-4ecc-9cdf-4870c0587fd8",
+          "title": null,
+          "timestamp": "2026-12-09T20:29:45.903Z",
+          "totalDurationMs": 3389862
+        },
+        {
+          "id": "0c5b36bc-963f-4b9b-9e13-b2e05c040d5c",
+          "title": null,
+          "timestamp": "2026-12-09T19:18:48.844Z",
+          "totalDurationMs": 6555354
+        },
+        {
+          "id": "95589292-7c9c-4026-aaeb-0216ded0983b",
+          "title": null,
+          "timestamp": "2026-12-09T17:56:04.796Z",
+          "totalDurationMs": 3734342
+        },
+        {
+          "id": "8d79d738-4cd1-42a2-807a-c41f2a3830e9",
+          "title": null,
+          "timestamp": "2026-12-09T17:14:57.865Z",
+          "totalDurationMs": 4666513
+        },
+        {
+          "id": "212202e2-2e7a-467b-a665-78b3247b0aa8",
+          "title": null,
+          "timestamp": "2026-12-09T01:08:18.936Z",
+          "totalDurationMs": 644906
+        },
+        {
+          "id": "af09a466-cd92-41e3-926a-6b7442441622",
+          "title": null,
+          "timestamp": "2026-12-09T00:52:51.988Z",
+          "totalDurationMs": 1389367
+        },
+        {
+          "id": "0a57836a-3723-4aec-9231-5e9e41addc65",
+          "title": null,
+          "timestamp": "2026-12-09T00:52:06.032Z",
+          "totalDurationMs": 45711
+        },
+        {
+          "id": "79764469-294a-475b-a4ae-dc537de16e16",
+          "title": null,
+          "timestamp": "2026-12-08T21:48:37.029Z",
+          "totalDurationMs": 468539
+        },
+        {
+          "id": "db1ca68f-40e6-4707-9d1c-82d7121a6a77",
+          "title": null,
+          "timestamp": "2026-12-08T21:39:41.110Z",
+          "totalDurationMs": 901809
+        },
+        {
+          "id": "26f1dafc-5a58-4bc4-a310-1beea28bcff9",
+          "title": null,
+          "timestamp": "2026-12-08T21:39:07.428Z",
+          "totalDurationMs": 33446
+        },
+        {
+          "id": "291f31cb-2b82-43fa-9cef-ba14ba61a117",
+          "title": null,
+          "timestamp": "2026-12-08T17:21:13.588Z",
+          "totalDurationMs": 10713307
         }
       ]
     },
@@ -2058,75 +2143,27 @@
       ]
     },
     {
-      "projectName": "312",
-      "totalSessions": 11,
-      "totalDurationMs": 29890277,
+      "projectName": "133",
+      "totalSessions": 3,
+      "totalDurationMs": 29002362,
       "sessions": [
         {
-          "id": "634c03bc-6bf7-4ecc-9cdf-4870c0587fd8",
+          "id": "90539acf-d687-46be-9fd3-84a6d224012f",
           "title": null,
-          "timestamp": "2026-12-09T20:29:45.903Z",
-          "totalDurationMs": 1299799
+          "timestamp": "2026-12-10T00:35:05.536Z",
+          "totalDurationMs": 13048948
         },
         {
-          "id": "0c5b36bc-963f-4b9b-9e13-b2e05c040d5c",
+          "id": "70fd9d4c-95db-414a-ae4b-b49d26416912",
           "title": null,
-          "timestamp": "2026-12-09T19:18:48.844Z",
-          "totalDurationMs": 5992538
+          "timestamp": "2026-12-09T23:19:24.029Z",
+          "totalDurationMs": 15855259
         },
         {
-          "id": "95589292-7c9c-4026-aaeb-0216ded0983b",
+          "id": "cfb68dbe-fa60-4a7d-936b-9bb811acafc8",
           "title": null,
-          "timestamp": "2026-12-09T17:56:04.796Z",
-          "totalDurationMs": 3734342
-        },
-        {
-          "id": "8d79d738-4cd1-42a2-807a-c41f2a3830e9",
-          "title": null,
-          "timestamp": "2026-12-09T17:14:57.865Z",
-          "totalDurationMs": 4666513
-        },
-        {
-          "id": "212202e2-2e7a-467b-a665-78b3247b0aa8",
-          "title": null,
-          "timestamp": "2026-12-09T01:08:18.936Z",
-          "totalDurationMs": 644906
-        },
-        {
-          "id": "af09a466-cd92-41e3-926a-6b7442441622",
-          "title": null,
-          "timestamp": "2026-12-09T00:52:51.988Z",
-          "totalDurationMs": 1389367
-        },
-        {
-          "id": "0a57836a-3723-4aec-9231-5e9e41addc65",
-          "title": null,
-          "timestamp": "2026-12-09T00:52:06.032Z",
-          "totalDurationMs": 45711
-        },
-        {
-          "id": "79764469-294a-475b-a4ae-dc537de16e16",
-          "title": null,
-          "timestamp": "2026-12-08T21:48:37.029Z",
-          "totalDurationMs": 468539
-        },
-        {
-          "id": "db1ca68f-40e6-4707-9d1c-82d7121a6a77",
-          "title": null,
-          "timestamp": "2026-12-08T21:39:41.110Z",
-          "totalDurationMs": 901809
-        },
-        {
-          "id": "26f1dafc-5a58-4bc4-a310-1beea28bcff9",
-          "title": null,
-          "timestamp": "2026-12-08T21:39:07.428Z",
-          "totalDurationMs": 33446
-        },
-        {
-          "id": "291f31cb-2b82-43fa-9cef-ba14ba61a117",
-          "title": null,
-          "timestamp": "2026-12-08T17:21:13.588Z",
-          "totalDurationMs": 10713307
+          "timestamp": "2026-12-08T17:33:15.366Z",
+          "totalDurationMs": 98155
         }
       ]
     },
@@ -5472,37 +5509,6 @@
       ]
     },
     {
-      "projectName": "design-reference-library",
-      "totalSessions": 4,
-      "totalDurationMs": 782852,
-      "sessions": [
-        {
-          "id": "67db24e5-2943-4ab7-a4cd-d0c636e30213",
-          "title": null,
-          "timestamp": "2026-11-09T21:17:01.969Z",
-          "totalDurationMs": 280434
-        },
-        {
-          "id": "2db1a204-1f6d-4bf6-8e0e-f60836bcef8f",
-          "title": null,
-          "timestamp": "2026-11-09T21:12:37.821Z",
-          "totalDurationMs": 262228
-        },
-        {
-          "id": "0568f16d-74c9-445b-9667-1069c21350b2",
-          "title": null,
-          "timestamp": "2026-11-09T20:35:38.615Z",
-          "totalDurationMs": 23217
-        },
-        {
-          "id": "e22870b9-aae6-4e71-b20f-efa3d7f7a133",
-          "title": null,
-          "timestamp": "2026-11-09T20:26:36.254Z",
-          "totalDurationMs": 216973
-        }
-      ]
-    },
-    {
       "projectName": "three-directions-78fd",
       "totalSessions": 1,
       "totalDurationMs": 730407,
@@ -5888,67 +5894,6 @@
           "title": null,
           "timestamp": "2026-11-14T23:28:05.996Z",
           "totalDurationMs": 269894
-        }
-      ]
-    },
-    {
-      "projectName": "review",
-      "totalSessions": 9,
-      "totalDurationMs": 267472,
-      "sessions": [
-        {
-          "id": "ed5db8f6-1b33-4fe6-8267-c8910e839315",
-          "title": null,
-          "timestamp": "2026-11-09T21:15:50.474Z",
-          "totalDurationMs": 14508
-        },
-        {
-          "id": "92b0d46b-1f1a-43fa-b86d-b0b8f6e961af",
-          "title": null,
-          "timestamp": "2026-11-09T21:14:34.108Z",
-          "totalDurationMs": 24344
-        },
-        {
-          "id": "9748b1e7-785e-41ab-b7f4-e9157ed93c9d",
-          "title": null,
-          "timestamp": "2026-11-09T21:14:34.107Z",
-          "totalDurationMs": 35520
-        },
-        {
-          "id": "cd775409-5e72-43fe-b3d6-565354aaaed3",
-          "title": null,
-          "timestamp": "2026-11-09T21:13:45.949Z",
-          "totalDurationMs": 32613
-        },
-        {
-          "id": "c3349894-86b4-4ff3-b4c8-87bb39cd12b7",
-          "title": null,
-          "timestamp": "2026-11-09T21:13:45.908Z",
-          "totalDurationMs": 24016
-        },
-        {
-          "id": "827488dd-9d73-40b4-b2e6-6d354f64ec4b",
-          "title": null,
-          "timestamp": "2026-11-09T21:13:32.407Z",
-          "totalDurationMs": 32068
-        },
-        {
-          "id": "5389418f-dc96-400e-8c5f-2610710b792e",
-          "title": null,
-          "timestamp": "2026-11-09T21:13:32.351Z",
-          "totalDurationMs": 28058
-        },
-        {
-          "id": "e843b4d7-19ee-4271-a3d4-030193730943",
-          "title": null,
-          "timestamp": "2026-11-09T21:13:20.771Z",
-          "totalDurationMs": 38400
-        },
-        {
-          "id": "46e99e64-95ac-4fef-b538-29b53f05d397",
-          "title": null,
-          "timestamp": "2026-11-09T21:13:20.734Z",
-          "totalDurationMs": 37945
         }
       ]
     },
@@ -6654,19 +6599,6 @@
       ]
     },
     {
-      "projectName": "133",
-      "totalSessions": 1,
-      "totalDurationMs": 98155,
-      "sessions": [
-        {
-          "id": "cfb68dbe-fa60-4a7d-936b-9bb811acafc8",
-          "title": null,
-          "timestamp": "2026-12-08T17:33:15.366Z",
-          "totalDurationMs": 98155
-        }
-      ]
-    },
-    {
       "projectName": "68764b13660dd0eadca234cfecf46d3f5d600e678f2e98ba60f41577f87a4f88",
       "totalSessions": 1,
       "totalDurationMs": 97227,
@@ -6936,6 +6868,37 @@
           "title": null,
           "timestamp": "2026-11-16T05:08:54.617Z",
           "totalDurationMs": 79093
+        }
+      ]
+    },
+    {
+      "projectName": "Documents",
+      "totalSessions": 4,
+      "totalDurationMs": 76614,
+      "sessions": [
+        {
+          "id": "ee177f0d-fbc3-477d-8535-de5fab7c9a72",
+          "title": null,
+          "timestamp": "2026-12-09T21:36:31.993Z",
+          "totalDurationMs": 31419
+        },
+        {
+          "id": "fb537935-2b75-401a-8680-6147ad5a512b",
+          "title": null,
+          "timestamp": "2026-12-09T21:32:11.470Z",
+          "totalDurationMs": 21956
+        },
+        {
+          "id": "a65202a9-6b40-4e00-a4a3-5c2102a6df20",
+          "title": null,
+          "timestamp": "2026-12-09T21:31:52.360Z",
+          "totalDurationMs": 20486
+        },
+        {
+          "id": "2d91e07d-7f83-4b8c-bd0e-0f6852ef1727",
+          "title": null,
+          "timestamp": "2026-12-09T21:31:02.210Z",
+          "totalDurationMs": 2753
         }
       ]
     },
@@ -8166,19 +8129,6 @@
       ]
     },
     {
-      "projectName": "review-visuals-040-17zxiv93",
-      "totalSessions": 1,
-      "totalDurationMs": 32488,
-      "sessions": [
-        {
-          "id": "7f6abbdc-19cd-4a0b-8461-9bd5d51b1b8d",
-          "title": null,
-          "timestamp": "2026-11-09T21:13:11.826Z",
-          "totalDurationMs": 32488
-        }
-      ]
-    },
-    {
       "projectName": "untitled-canvas-e6a6",
       "totalSessions": 1,
       "totalDurationMs": 32116,
@@ -8201,19 +8151,6 @@
           "title": null,
           "timestamp": "2026-11-15T22:35:28.340Z",
           "totalDurationMs": 31324
-        }
-      ]
-    },
-    {
-      "projectName": "review-visuals-020-6kez2a31",
-      "totalSessions": 1,
-      "totalDurationMs": 31093,
-      "sessions": [
-        {
-          "id": "327abd99-ea82-48af-b413-563fcc83e3c7",
-          "title": null,
-          "timestamp": "2026-11-09T21:13:11.832Z",
-          "totalDurationMs": 31093
         }
       ]
     },
@@ -8266,32 +8203,6 @@
           "title": null,
           "timestamp": "2026-11-14T21:11:35.821Z",
           "totalDurationMs": 29088
-        }
-      ]
-    },
-    {
-      "projectName": "review-visuals-000-4k49_ek0",
-      "totalSessions": 1,
-      "totalDurationMs": 28877,
-      "sessions": [
-        {
-          "id": "940b6a64-d50c-42df-aa61-6d1a201d197b",
-          "title": null,
-          "timestamp": "2026-11-09T21:15:14.089Z",
-          "totalDurationMs": 28877
-        }
-      ]
-    },
-    {
-      "projectName": "review-visuals-000-ixaw62o3",
-      "totalSessions": 1,
-      "totalDurationMs": 28715,
-      "sessions": [
-        {
-          "id": "7a933786-1769-472a-ae80-4191777b028b",
-          "title": null,
-          "timestamp": "2026-11-09T21:13:11.788Z",
-          "totalDurationMs": 28715
         }
       ]
     },
@@ -8588,6 +8499,19 @@
       ]
     },
     {
+      "projectName": "d73f90666d7bad5d480cc5644bbc735b4e5c77a1463339eede33e47d39184c09",
+      "totalSessions": 1,
+      "totalDurationMs": 20210,
+      "sessions": [
+        {
+          "id": "f73cb059-aefc-4bad-9ffc-8e9614465826",
+          "title": null,
+          "timestamp": "2026-12-09T21:41:45.951Z",
+          "totalDurationMs": 20210
+        }
+      ]
+    },
+    {
       "projectName": "untitled-canvas-d73c",
       "totalSessions": 1,
       "totalDurationMs": 20008,
@@ -8874,19 +8798,6 @@
       ]
     },
     {
-      "projectName": "review-visuals-000-wu4ykxlo",
-      "totalSessions": 1,
-      "totalDurationMs": 15515,
-      "sessions": [
-        {
-          "id": "0d56811b-b911-4936-82d4-b92bc53bdbbd",
-          "title": null,
-          "timestamp": "2026-11-09T21:15:54.430Z",
-          "totalDurationMs": 15515
-        }
-      ]
-    },
-    {
       "projectName": "without-the-layer-5420",
       "totalSessions": 1,
       "totalDurationMs": 15441,
@@ -9108,19 +9019,6 @@
           "title": null,
           "timestamp": "2026-11-13T16:38:30.820Z",
           "totalDurationMs": 3391
-        }
-      ]
-    },
-    {
-      "projectName": "review-visuals-000-d78j74vl",
-      "totalSessions": 1,
-      "totalDurationMs": 10921,
-      "sessions": [
-        {
-          "id": "0372050b-af1c-4aa1-8f20-ac74ccee8432",
-          "title": null,
-          "timestamp": "2026-11-09T21:16:37.009Z",
-          "totalDurationMs": 10921
         }
       ]
     },
@@ -9416,15 +9314,15 @@
       ]
     },
     {
-      "projectName": "review-visuals-060-wpkhvux1",
+      "projectName": "",
       "totalSessions": 1,
-      "totalDurationMs": 5441,
+      "totalDurationMs": 5493,
       "sessions": [
         {
-          "id": "b50afcd3-d0f3-4c65-8de7-f3b5b0c2df65",
+          "id": "a0137e6b-845c-45df-9626-1bef2fe2a5e2",
           "title": null,
-          "timestamp": "2026-11-09T21:13:11.627Z",
-          "totalDurationMs": 5441
+          "timestamp": "2026-12-09T21:28:04.075Z",
+          "totalDurationMs": 5493
         }
       ]
     },
@@ -9568,19 +9466,6 @@
           "title": null,
           "timestamp": "2026-11-15T00:00:51.819Z",
           "totalDurationMs": 3994
-        }
-      ]
-    },
-    {
-      "projectName": "review-visuals-020-luf0m_ls",
-      "totalSessions": 1,
-      "totalDurationMs": 3856,
-      "sessions": [
-        {
-          "id": "1bf7ebff-af32-4484-a141-7682091923f6",
-          "title": null,
-          "timestamp": "2026-11-09T21:15:14.317Z",
-          "totalDurationMs": 3856
         }
       ]
     },
@@ -9748,13 +9633,17 @@
     }
   ],
   "activity": {
+    "2026-12-10": {
+      "sessions": 6,
+      "durationMs": 13643784
+    },
     "2026-12-09": {
-      "sessions": 193,
-      "durationMs": 380208236
+      "sessions": 209,
+      "durationMs": 510044498
     },
     "2026-12-08": {
       "sessions": 427,
-      "durationMs": 1001300635
+      "durationMs": 1042199533
     },
     "2026-12-07": {
       "sessions": 25,
@@ -9933,8 +9822,8 @@
       "durationMs": 71096456
     },
     "2026-11-09": {
-      "sessions": 22,
-      "durationMs": 62655170
+      "sessions": 1,
+      "durationMs": 61447940
     },
     "2026-11-05": {
       "sessions": 2,
@@ -9958,61 +9847,63 @@
     }
   },
   "tokenUsage": {
-    "inputTokens": 1171436,
-    "outputTokens": 166229389,
-    "cacheReadTokens": 34405829177,
-    "cacheCreationTokens": 745639052
+    "inputTokens": 1178170,
+    "outputTokens": 169436266,
+    "cacheReadTokens": 35067746065,
+    "cacheCreationTokens": 778202364
   },
   "toolUsage": {
-    "ToolSearch": 1671,
+    "Agent": 783,
+    "Bash": 96139,
+    "Read": 22222,
+    "WebFetch": 326,
+    "ToolSearch": 1693,
+    "mcp__playwright__browser_resize": 24,
+    "mcp__playwright__browser_navigate": 34,
     "mcp__claude_ai_Notion__notion-fetch": 43,
     "mcp__claude_ai_Notion__notion-create-file-upload": 3,
-    "Bash": 94362,
     "mcp__claude_ai_Notion__notion-update-page": 7,
-    "Agent": 766,
-    "Artifact": 134,
-    "Skill": 151,
-    "Write": 3051,
-    "mcp__playwright__browser_resize": 22,
-    "mcp__playwright__browser_navigate": 31,
+    "Artifact": 137,
+    "Skill": 152,
+    "Write": 3086,
     "mcp__playwright__browser_take_screenshot": 6,
-    "Read": 21279,
-    "TaskStop": 176,
-    "mcp__context7__resolve-library-id": 25,
-    "mcp__context7__query-docs": 30,
-    "Edit": 3495,
-    "mcp__t3-code__link_pull_request": 252,
-    "mcp__t3-code__watch_pull_request": 275,
-    "mcp__t3-code__t3_background_wait": 763,
-    "mcp__t3-code__pull_request_read": 245,
-    "mcp__t3-code__pull_request_respond": 283,
-    "mcp__t3-code__pull_request_merge": 126,
-    "mcp__t3-code__unwatch_pull_request": 98,
+    "TaskStop": 177,
+    "mcp__context7__resolve-library-id": 26,
+    "mcp__context7__query-docs": 31,
+    "mcp__production-postgres-readonly__execute_sql": 366,
+    "mcp__t3-code__link_pull_request": 259,
+    "mcp__t3-code__pull_request_update": 63,
+    "mcp__t3-code__watch_pull_request": 279,
+    "mcp__t3-code__pull_request_read": 250,
+    "mcp__t3-code__pull_request_respond": 289,
+    "mcp__t3-code__unwatch_pull_request": 101,
+    "mcp__t3-code__pull_request_merge": 127,
+    "Edit": 3479,
+    "mcp__t3-code__t3_background_wait": 768,
+    "mcp__diffviz-browser__browser_navigate": 13,
+    "mcp__t3-code__ci_rerun": 31,
     "mcp__t3-code__t3_thread_list": 23,
-    "mcp__t3-code__t3_thread_read": 113,
+    "mcp__t3-code__t3_thread_read": 119,
     "mcp__t3-code__link_pull_requests": 31,
-    "mcp__t3-code__orchestrator_capabilities": 34,
-    "mcp__t3-code__delegate_task": 243,
-    "mcp__t3-code__pull_request_update": 62,
+    "mcp__t3-code__orchestrator_capabilities": 36,
+    "mcp__t3-code__delegate_task": 251,
     "mcp__t3-code__pull_request_create": 18,
-    "mcp__t3-code__ci_rerun": 30,
-    "mcp__t3-code__send_to_user": 48,
+    "mcp__t3-code__send_to_user": 56,
     "mcp__claude_ai_Notion__notion-get-context": 2,
     "mcp__claude_ai_Notion__notion-search": 8,
     "mcp__t3-code__t3_thread_search": 15,
     "AskUserQuestion": 26,
     "mcp__t3-code__request_secret": 19,
-    "Monitor": 272,
+    "Monitor": 274,
     "mcp__claude_ai_Slack__slack_read_thread": 34,
     "mcp__claude_ai_Slack__slack_read_file": 19,
     "mcp__diffviz-browser__browser_resize": 10,
-    "mcp__diffviz-browser__browser_navigate": 12,
     "mcp__t3-code__html_preview": 39,
     "mcp__t3-code__html_render": 18,
     "WebSearch": 244,
     "SendMessage": 702,
-    "Glob": 58,
-    "Grep": 469,
+    "Glob": 52,
+    "Grep": 417,
     "mcp__t3-code__ci_logs": 42,
     "ListAgents": 5,
     "mcp__claude_ai_Notion__notion-query-data-sources": 1,
@@ -10031,8 +9922,6 @@
     "mcp__t3-code__t3_thread_send": 172,
     "mcp__t3-code__unlink_pull_request": 2,
     "mcp__t3-code__pull_request_list": 16,
-    "mcp__production-postgres-readonly__execute_sql": 363,
-    "WebFetch": 324,
     "mcp__t3-code__schedule_task": 9,
     "mcp__t3-code__t3_thread_wait": 24,
     "mcp__t3-code__delete_scheduled_task": 1,
@@ -10046,7 +9935,7 @@
     "mcp__t3-code__preview_navigate": 23,
     "mcp__t3-code__preview_find": 1,
     "mcp__exa__web_search_exa": 194,
-    "PushNotification": 13,
+    "PushNotification": 15,
     "mcp__t3-code__task_status": 14,
     "mcp__production-postgres-readonly__list_tables": 11,
     "ArtifactData": 218,
@@ -10178,6 +10067,9 @@
     "mcp__contra-studio-app__studio_generate_video": 8,
     "mcp__studio__canvas_read": 7,
     "mcp__contra-studio-app__studio_quote_media": 2,
+    "mcp__pencil__start_task": 3,
+    "mcp__pencil__execute": 12,
+    "mcp__pencil__read_skill": 1,
     "mcp__contra-studio-app__studio_get_budget": 12,
     "mcp__canvas__canvas_read_file": 2,
     "mcp__brand__brand_facts": 1,
