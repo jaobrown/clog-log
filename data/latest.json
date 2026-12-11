@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-11T17:01:12.042Z",
+  "generatedAt": "2026-12-11T21:01:17.388Z",
   "username": "jaobrown",
   "summary": {
     "totalSessions": 1574,
-    "totalDurationMs": 9006521308,
-    "totalTokens": 37284881612,
+    "totalDurationMs": 9019855358,
+    "totalTokens": 37345379313,
     "projectCount": 388
   },
   "projects": [
     {
       "projectName": "top secret",
       "totalSessions": 525,
-      "totalDurationMs": 5627043072,
+      "totalDurationMs": 5640377122,
       "sessions": [
         {
           "id": "0fdcd1c5-75ed-4d6e-83a1-1d4efc62bdc3",
           "title": "**********",
           "timestamp": "2026-12-11T15:58:52.721Z",
-          "totalDurationMs": 3281149
+          "totalDurationMs": 9038505
         },
         {
           "id": "ec883ad3-e877-46c3-ae7b-470dca2e9b02",
@@ -83,7 +83,7 @@
           "id": "e8c1c544-f98c-4f2b-8b1a-238baf194dda",
           "title": "**********",
           "timestamp": "2026-12-11T13:10:23.997Z",
-          "totalDurationMs": 13833252
+          "totalDurationMs": 15989293
         },
         {
           "id": "bae05d9c-7988-4321-89c0-d49646798982",
@@ -107,7 +107,7 @@
           "id": "a7e9c1ec-23e5-46e1-9ed2-e5aaaae55182",
           "title": "**********",
           "timestamp": "2026-12-10T20:56:14.959Z",
-          "totalDurationMs": 68668297
+          "totalDurationMs": 74088950
         },
         {
           "id": "be9c82af-8ad7-42fc-9e9f-efa37e247cf6",
@@ -9826,11 +9826,11 @@
   "activity": {
     "2026-12-11": {
       "sessions": 19,
-      "durationMs": 26929229
+      "durationMs": 34842626
     },
     "2026-12-10": {
       "sessions": 39,
-      "durationMs": 320902258
+      "durationMs": 326322911
     },
     "2026-12-09": {
       "sessions": 213,
@@ -10042,20 +10042,25 @@
     }
   },
   "tokenUsage": {
-    "inputTokens": 1191287,
-    "outputTokens": 175006275,
-    "cacheReadTokens": 36303650276,
-    "cacheCreationTokens": 805033774
+    "inputTokens": 1191803,
+    "outputTokens": 175116015,
+    "cacheReadTokens": 36363772439,
+    "cacheCreationTokens": 805299056
   },
   "toolUsage": {
-    "Bash": 98713,
-    "mcp__t3-code__t3_background_wait": 823,
-    "ToolSearch": 1820,
-    "Monitor": 278,
-    "Read": 22706,
+    "Bash": 98812,
+    "mcp__t3-code__t3_background_wait": 825,
+    "ToolSearch": 1824,
+    "Monitor": 282,
+    "Read": 22714,
+    "mcp__t3-code__link_pull_request": 285,
+    "mcp__t3-code__watch_pull_request": 296,
+    "mcp__t3-code__pull_request_read": 273,
+    "mcp__t3-code__pull_request_merge": 134,
+    "mcp__t3-code__unwatch_pull_request": 106,
     "mcp__production-postgres-readonly__execute_sql": 404,
     "Write": 3108,
-    "Edit": 3517,
+    "Edit": 3519,
     "Skill": 155,
     "mcp__claude-artifacts__guide": 3,
     "mcp__claude-artifacts__publish_files": 1,
@@ -10069,12 +10074,8 @@
     "mcp__t3-code__delegate_task": 277,
     "mcp__t3-code__t3_thread_send": 190,
     "mcp__t3-code__pull_request_create": 22,
-    "mcp__t3-code__link_pull_request": 284,
-    "mcp__t3-code__pull_request_read": 270,
     "mcp__t3-code__pull_request_update": 64,
-    "mcp__t3-code__watch_pull_request": 295,
     "mcp__t3-code__pull_request_respond": 299,
-    "mcp__t3-code__pull_request_merge": 133,
     "mcp__t3-code__ci_rerun": 36,
     "TaskStop": 181,
     "mcp__claude_ai_Notion__notion-get-context": 4,
@@ -10099,7 +10100,6 @@
     "mcp__t3-code__preview_snapshot": 82,
     "mcp__t3-code__t3_preview_close": 12,
     "mcp__t3-code__send_to_user": 58,
-    "mcp__t3-code__unwatch_pull_request": 105,
     "mcp__t3-code__preview_act": 96,
     "mcp__t3-code__preview_wait_for": 48,
     "mcp__t3-code__preview_evaluate": 196,
