@@ -1,18 +1,24 @@
 {
-  "generatedAt": "2026-12-11T21:01:17.388Z",
+  "generatedAt": "2026-12-12T13:02:09.525Z",
   "username": "jaobrown",
   "summary": {
     "totalSessions": 1574,
-    "totalDurationMs": 9019855358,
-    "totalTokens": 37345379313,
+    "totalDurationMs": 8942325159,
+    "totalTokens": 36878124941,
     "projectCount": 388
   },
   "projects": [
     {
       "projectName": "top secret",
-      "totalSessions": 525,
-      "totalDurationMs": 5640377122,
+      "totalSessions": 523,
+      "totalDurationMs": 5559219033,
       "sessions": [
+        {
+          "id": "ec69da7f-9fda-4eb5-91b8-ed699a6111bf",
+          "title": "**********",
+          "timestamp": "2026-12-12T03:34:41.890Z",
+          "totalDurationMs": 354199
+        },
         {
           "id": "0fdcd1c5-75ed-4d6e-83a1-1d4efc62bdc3",
           "title": "**********",
@@ -143,7 +149,7 @@
           "id": "3e98bc54-7765-40d1-8acb-b292af15419b",
           "title": "**********",
           "timestamp": "2026-12-10T19:18:03.597Z",
-          "totalDurationMs": 68829599
+          "totalDurationMs": 94273795
         },
         {
           "id": "c7b26244-bb41-41c3-abc8-ea858aa022c3",
@@ -1562,22 +1568,10 @@
           "totalDurationMs": 162332
         },
         {
-          "id": "6db22e06-bb1f-468a-82ed-f6b8545d283a",
-          "title": "**********",
-          "timestamp": "2026-11-11T16:32:37.104Z",
-          "totalDurationMs": 6465520
-        },
-        {
           "id": "22196ce7-c298-4ff4-8c4c-2c0690abebe3",
           "title": "**********",
           "timestamp": "2026-11-10T14:50:15.388Z",
           "totalDurationMs": 286899658
-        },
-        {
-          "id": "b642e131-7c1d-4587-8edc-b712ce081c6d",
-          "title": "**********",
-          "timestamp": "2026-11-10T14:50:15.388Z",
-          "totalDurationMs": 100490964
         },
         {
           "id": "76183879-4fd7-4c40-a575-8cb2d37ec66e",
@@ -5205,6 +5199,31 @@
       ]
     },
     {
+      "projectName": "partnerships-static-sites",
+      "totalSessions": 3,
+      "totalDurationMs": 5576889,
+      "sessions": [
+        {
+          "id": "742267e7-05de-41b3-a573-a62833495bf4",
+          "title": null,
+          "timestamp": "2026-12-11T23:02:38.770Z",
+          "totalDurationMs": 1834213
+        },
+        {
+          "id": "a2615caf-fec7-4fc3-aa86-2dbb5379f5c1",
+          "title": null,
+          "timestamp": "2026-12-11T23:02:38.770Z",
+          "totalDurationMs": 1793677
+        },
+        {
+          "id": "c12c6c2c-394a-4f6a-a39a-32e0f14bb294",
+          "title": null,
+          "timestamp": "2026-12-09T18:49:52.233Z",
+          "totalDurationMs": 1948999
+        }
+      ]
+    },
+    {
       "projectName": "61",
       "totalSessions": 9,
       "totalDurationMs": 5346346,
@@ -5448,19 +5467,6 @@
           "title": null,
           "timestamp": "2026-12-09T16:30:25.757Z",
           "totalDurationMs": 2522055
-        }
-      ]
-    },
-    {
-      "projectName": "partnerships-static-sites",
-      "totalSessions": 1,
-      "totalDurationMs": 1948999,
-      "sessions": [
-        {
-          "id": "c12c6c2c-394a-4f6a-a39a-32e0f14bb294",
-          "title": null,
-          "timestamp": "2026-12-09T18:49:52.233Z",
-          "totalDurationMs": 1948999
         }
       ]
     },
@@ -9824,13 +9830,17 @@
     }
   ],
   "activity": {
+    "2026-12-12": {
+      "sessions": 1,
+      "durationMs": 354199
+    },
     "2026-12-11": {
-      "sessions": 19,
-      "durationMs": 34842626
+      "sessions": 21,
+      "durationMs": 38470516
     },
     "2026-12-10": {
-      "sessions": 39,
-      "durationMs": 326322911
+      "sessions": 40,
+      "durationMs": 351767107
     },
     "2026-12-09": {
       "sessions": 213,
@@ -9924,13 +9934,9 @@
       "sessions": 1,
       "durationMs": 162332
     },
-    "2026-11-11": {
-      "sessions": 3,
-      "durationMs": 6465520
-    },
     "2026-11-10": {
-      "sessions": 73,
-      "durationMs": 387395872
+      "sessions": 72,
+      "durationMs": 286904908
     },
     "2026-10-15": {
       "sessions": 3,
@@ -10042,42 +10048,42 @@
     }
   },
   "tokenUsage": {
-    "inputTokens": 1191803,
-    "outputTokens": 175116015,
-    "cacheReadTokens": 36363772439,
-    "cacheCreationTokens": 805299056
+    "inputTokens": 1189261,
+    "outputTokens": 173163270,
+    "cacheReadTokens": 35904378313,
+    "cacheCreationTokens": 799394097
   },
   "toolUsage": {
-    "Bash": 98812,
-    "mcp__t3-code__t3_background_wait": 825,
-    "ToolSearch": 1824,
+    "Bash": 98354,
+    "ToolSearch": 1832,
+    "mcp__t3-code__request_secret": 23,
+    "mcp__t3-code__t3_background_wait": 815,
     "Monitor": 282,
-    "Read": 22714,
-    "mcp__t3-code__link_pull_request": 285,
-    "mcp__t3-code__watch_pull_request": 296,
-    "mcp__t3-code__pull_request_read": 273,
-    "mcp__t3-code__pull_request_merge": 134,
-    "mcp__t3-code__unwatch_pull_request": 106,
+    "Read": 22533,
+    "mcp__t3-code__link_pull_request": 277,
+    "mcp__t3-code__watch_pull_request": 298,
+    "mcp__t3-code__pull_request_read": 281,
+    "mcp__t3-code__pull_request_merge": 135,
+    "mcp__t3-code__unwatch_pull_request": 108,
     "mcp__production-postgres-readonly__execute_sql": 404,
-    "Write": 3108,
-    "Edit": 3519,
-    "Skill": 155,
+    "Write": 3082,
+    "Edit": 3509,
+    "Skill": 158,
     "mcp__claude-artifacts__guide": 3,
     "mcp__claude-artifacts__publish_files": 1,
-    "Agent": 826,
-    "mcp__t3-code__request_secret": 22,
-    "ListAgents": 6,
-    "SendMessage": 710,
+    "Agent": 764,
+    "ListAgents": 5,
+    "SendMessage": 468,
     "mcp__context7__resolve-library-id": 29,
     "mcp__context7__query-docs": 36,
     "mcp__t3-code__orchestrator_capabilities": 46,
     "mcp__t3-code__delegate_task": 277,
     "mcp__t3-code__t3_thread_send": 190,
     "mcp__t3-code__pull_request_create": 22,
-    "mcp__t3-code__pull_request_update": 64,
+    "mcp__t3-code__pull_request_update": 66,
     "mcp__t3-code__pull_request_respond": 299,
     "mcp__t3-code__ci_rerun": 36,
-    "TaskStop": 181,
+    "TaskStop": 191,
     "mcp__claude_ai_Notion__notion-get-context": 4,
     "Artifact": 142,
     "mcp__t3-code__t3_preview_list": 2,
@@ -10087,8 +10093,8 @@
     "mcp__exa__web_search_exa": 274,
     "mcp__exa__web_fetch_exa": 56,
     "WebSearch": 251,
-    "WebFetch": 338,
-    "mcp__playwright__browser_navigate": 37,
+    "WebFetch": 336,
+    "mcp__playwright__browser_navigate": 35,
     "mcp__linear-server__get_document": 6,
     "mcp__t3-code__link_issue": 16,
     "mcp__t3-code__t3_thread_read": 130,
@@ -10096,23 +10102,23 @@
     "mcp__playwright__browser_take_screenshot": 8,
     "mcp__t3-code__t3_thread_search": 19,
     "mcp__t3-code__preview_status": 3,
-    "mcp__t3-code__preview_open": 10,
-    "mcp__t3-code__preview_snapshot": 82,
-    "mcp__t3-code__t3_preview_close": 12,
-    "mcp__t3-code__send_to_user": 58,
+    "mcp__t3-code__preview_open": 32,
+    "mcp__t3-code__preview_snapshot": 107,
+    "mcp__t3-code__t3_preview_close": 17,
+    "mcp__t3-code__send_to_user": 60,
     "mcp__t3-code__preview_act": 96,
-    "mcp__t3-code__preview_wait_for": 48,
-    "mcp__t3-code__preview_evaluate": 196,
+    "mcp__t3-code__preview_wait_for": 52,
+    "mcp__t3-code__preview_evaluate": 223,
     "mcp__t3-code__preview_navigate": 27,
     "mcp__t3-code__t3_theme_read": 1,
     "mcp__linear-server__whoami": 1,
-    "mcp__linear-server__list_issues": 13,
-    "mcp__linear-server__save_issue": 106,
+    "mcp__linear-server__list_issues": 15,
+    "mcp__linear-server__save_issue": 118,
     "mcp__linear-server__get_project": 1,
-    "mcp__linear-server__prepare_file_upload": 18,
-    "mcp__claude_ai_Slack__slack_read_thread": 38,
-    "mcp__claude_ai_Slack__slack_read_file": 41,
-    "mcp__t3-code__ci_logs": 43,
+    "mcp__linear-server__prepare_file_upload": 19,
+    "mcp__claude_ai_Slack__slack_read_thread": 39,
+    "mcp__claude_ai_Slack__slack_read_file": 42,
+    "mcp__t3-code__ci_logs": 46,
     "mcp__t3-code__t3_thread_list": 25,
     "mcp__t3-code__task_cancel": 1,
     "mcp__t3-code__t3_thread_interrupt": 1,
@@ -10121,17 +10127,17 @@
     "mcp__claude_ai_Notion__notion-fetch": 45,
     "mcp__claude_ai_Notion__notion-create-file-upload": 3,
     "mcp__claude_ai_Notion__notion-update-page": 7,
-    "mcp__diffviz-browser__browser_navigate": 13,
+    "mcp__diffviz-browser__browser_navigate": 15,
     "mcp__t3-code__link_pull_requests": 31,
-    "AskUserQuestion": 26,
+    "AskUserQuestion": 28,
     "mcp__diffviz-browser__browser_resize": 10,
     "mcp__t3-code__html_preview": 39,
     "mcp__t3-code__html_render": 18,
     "Glob": 50,
     "Grep": 403,
     "mcp__claude_ai_Notion__notion-query-data-sources": 1,
-    "mcp__claude_ai_Slack__slack_search_channels": 12,
-    "mcp__claude_ai_Slack__slack_read_channel": 29,
+    "mcp__claude_ai_Slack__slack_search_channels": 11,
+    "mcp__claude_ai_Slack__slack_read_channel": 28,
     "mcp__claude_ai_Notion__notion-get-file-download-urls": 7,
     "mcp__claude_ai_Slack__slack_get_reactions": 2,
     "mcp__claude_ai_Slack__slack_read_user_profile": 18,
@@ -10151,10 +10157,10 @@
     "mcp__production-postgres-readonly__list_tables": 11,
     "ArtifactData": 218,
     "mcp__t3-code__list_thread_pull_requests": 1,
-    "mcp__t3-code__preview_resize": 14,
+    "mcp__t3-code__preview_resize": 23,
     "mcp__t3-code__t3_project_list": 3,
     "mcp__t3-code__t3_project_create": 2,
-    "mcp__claude_ai_Slack__slack_search_public": 8,
+    "mcp__claude_ai_Slack__slack_search_public": 4,
     "bash": 2,
     "mcp__ccd_turn__update_plan": 114,
     "mcp__Claude_Browser__preview_start": 16,
