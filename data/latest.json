@@ -1,18 +1,30 @@
 {
-  "generatedAt": "2026-12-12T21:00:43.268Z",
+  "generatedAt": "2026-12-13T13:00:37.857Z",
   "username": "jaobrown",
   "summary": {
-    "totalSessions": 1574,
-    "totalDurationMs": 8942325159,
-    "totalTokens": 36878124941,
-    "projectCount": 388
+    "totalSessions": 1495,
+    "totalDurationMs": 8648761062,
+    "totalTokens": 33231541443,
+    "projectCount": 382
   },
   "projects": [
     {
       "projectName": "top secret",
-      "totalSessions": 523,
-      "totalDurationMs": 5559219033,
+      "totalSessions": 451,
+      "totalDurationMs": 5265730986,
       "sessions": [
+        {
+          "id": "a0f6e5dd-3cc4-47d8-8ad3-28e728a62840",
+          "title": "**********",
+          "timestamp": "2026-12-13T12:40:52.192Z",
+          "totalDurationMs": 196063
+        },
+        {
+          "id": "bf0ed56c-643b-4b1d-98cc-21791fa5be42",
+          "title": "**********",
+          "timestamp": "2026-12-13T12:17:35.644Z",
+          "totalDurationMs": 196935
+        },
         {
           "id": "ec69da7f-9fda-4eb5-91b8-ed699a6111bf",
           "title": "**********",
@@ -1526,22 +1538,10 @@
           "totalDurationMs": 248830
         },
         {
-          "id": "45de7cf0-1130-4ea6-9295-9a5bb3810f85",
-          "title": "**********",
-          "timestamp": "2026-11-13T05:02:34.996Z",
-          "totalDurationMs": 6711649
-        },
-        {
           "id": "2ed7a5b4-eb2d-44b5-811c-3687646852c2",
           "title": "**********",
           "timestamp": "2026-11-13T03:55:47.263Z",
           "totalDurationMs": 39686861
-        },
-        {
-          "id": "1084ad70-7137-4a8e-ad4b-c8587d93cf4d",
-          "title": "**********",
-          "timestamp": "2026-11-13T03:06:37.072Z",
-          "totalDurationMs": 107406
         },
         {
           "id": "0c4a5b16-9b22-42ea-b8e3-a27fb3d44c82",
@@ -1560,18 +1560,6 @@
           "title": "**********",
           "timestamp": "2026-11-13T02:39:18.073Z",
           "totalDurationMs": 253426555
-        },
-        {
-          "id": "03b5d321-aa65-49e8-8550-470449a3c964",
-          "title": "**********",
-          "timestamp": "2026-11-12T17:24:03.177Z",
-          "totalDurationMs": 162332
-        },
-        {
-          "id": "22196ce7-c298-4ff4-8c4c-2c0690abebe3",
-          "title": "**********",
-          "timestamp": "2026-11-10T14:50:15.388Z",
-          "totalDurationMs": 286899658
         },
         {
           "id": "76183879-4fd7-4c40-a575-8cb2d37ec66e",
@@ -8346,19 +8334,6 @@
       ]
     },
     {
-      "projectName": "smoke-claude-code-8b71",
-      "totalSessions": 1,
-      "totalDurationMs": 29750,
-      "sessions": [
-        {
-          "id": "e6eb0c31-0bac-4baa-a46b-5062aa7269ea",
-          "title": null,
-          "timestamp": "2026-11-13T06:17:25.924Z",
-          "totalDurationMs": 29750
-        }
-      ]
-    },
-    {
       "projectName": "untitled-canvas-f42e",
       "totalSessions": 1,
       "totalDurationMs": 29088,
@@ -8459,19 +8434,6 @@
           "title": null,
           "timestamp": "2026-11-15T00:01:03.057Z",
           "totalDurationMs": 27608
-        }
-      ]
-    },
-    {
-      "projectName": "smoke-claude-code-3cff",
-      "totalSessions": 1,
-      "totalDurationMs": 27489,
-      "sessions": [
-        {
-          "id": "3b8ebcbe-3fa5-4c87-9717-40eaae5d89cb",
-          "title": null,
-          "timestamp": "2026-11-13T05:39:50.741Z",
-          "totalDurationMs": 27489
         }
       ]
     },
@@ -9356,19 +9318,6 @@
       ]
     },
     {
-      "projectName": "connection-claude-code-2039",
-      "totalSessions": 1,
-      "totalDurationMs": 8497,
-      "sessions": [
-        {
-          "id": "34579bab-85f3-4f25-b568-c0ecd53b4a49",
-          "title": null,
-          "timestamp": "2026-11-13T05:54:46.665Z",
-          "totalDurationMs": 8497
-        }
-      ]
-    },
-    {
       "projectName": "untitled-canvas-9861",
       "totalSessions": 1,
       "totalDurationMs": 8215,
@@ -9447,31 +9396,6 @@
       ]
     },
     {
-      "projectName": "cc-probe",
-      "totalSessions": 3,
-      "totalDurationMs": 7218,
-      "sessions": [
-        {
-          "id": "71e1c9e3-d8dc-46a1-943d-d0392796dd12",
-          "title": null,
-          "timestamp": "2026-11-13T16:31:02.908Z",
-          "totalDurationMs": 2606
-        },
-        {
-          "id": "7b67beb4-c49b-482f-b21d-6900dad2309c",
-          "title": null,
-          "timestamp": "2026-11-13T16:03:26.571Z",
-          "totalDurationMs": 1338
-        },
-        {
-          "id": "95182177-a5c6-4f72-ad03-4eed85697734",
-          "title": null,
-          "timestamp": "2026-11-13T05:34:55.619Z",
-          "totalDurationMs": 3274
-        }
-      ]
-    },
-    {
       "projectName": "untitled-canvas-e19a",
       "totalSessions": 1,
       "totalDurationMs": 6702,
@@ -9494,19 +9418,6 @@
           "title": null,
           "timestamp": "2026-12-10T22:07:58.859Z",
           "totalDurationMs": 6479
-        }
-      ]
-    },
-    {
-      "projectName": "outside-agent-aJQlk2",
-      "totalSessions": 1,
-      "totalDurationMs": 5776,
-      "sessions": [
-        {
-          "id": "69e8b454-1414-40e9-a68e-11cb019a9b1b",
-          "title": null,
-          "timestamp": "2026-11-13T06:08:30.539Z",
-          "totalDurationMs": 5776
         }
       ]
     },
@@ -9667,6 +9578,25 @@
       ]
     },
     {
+      "projectName": "cc-probe",
+      "totalSessions": 2,
+      "totalDurationMs": 3944,
+      "sessions": [
+        {
+          "id": "71e1c9e3-d8dc-46a1-943d-d0392796dd12",
+          "title": null,
+          "timestamp": "2026-11-13T16:31:02.908Z",
+          "totalDurationMs": 2606
+        },
+        {
+          "id": "7b67beb4-c49b-482f-b21d-6900dad2309c",
+          "title": null,
+          "timestamp": "2026-11-13T16:03:26.571Z",
+          "totalDurationMs": 1338
+        }
+      ]
+    },
+    {
       "projectName": "p1",
       "totalSessions": 1,
       "totalDurationMs": 3766,
@@ -9801,35 +9731,13 @@
           "totalDurationMs": 1065
         }
       ]
-    },
-    {
-      "projectName": "smoke-claude-code-7538",
-      "totalSessions": 1,
-      "totalDurationMs": 686,
-      "sessions": [
-        {
-          "id": "08742cc5-20c2-4d51-a2c8-095a63267e1a",
-          "title": null,
-          "timestamp": "2026-11-13T06:16:41.693Z",
-          "totalDurationMs": 686
-        }
-      ]
-    },
-    {
-      "projectName": "smoke-claude-code-1c3c",
-      "totalSessions": 1,
-      "totalDurationMs": 578,
-      "sessions": [
-        {
-          "id": "6faae549-603b-412a-8b5b-a0d12cc141e1",
-          "title": null,
-          "timestamp": "2026-11-13T06:16:56.861Z",
-          "totalDurationMs": 578
-        }
-      ]
     }
   ],
   "activity": {
+    "2026-12-13": {
+      "sessions": 2,
+      "durationMs": 392998
+    },
     "2026-12-12": {
       "sessions": 1,
       "durationMs": 354199
@@ -9927,16 +9835,12 @@
       "durationMs": 64772305
     },
     "2026-11-13": {
-      "sessions": 69,
-      "durationMs": 1404748870
-    },
-    "2026-11-12": {
-      "sessions": 1,
-      "durationMs": 162332
+      "sessions": 60,
+      "durationMs": 1397853765
     },
     "2026-11-10": {
-      "sessions": 72,
-      "durationMs": 286904908
+      "sessions": 1,
+      "durationMs": 5250
     },
     "2026-10-15": {
       "sessions": 3,
@@ -10048,32 +9952,32 @@
     }
   },
   "tokenUsage": {
-    "inputTokens": 1189261,
-    "outputTokens": 173163270,
-    "cacheReadTokens": 35904378313,
-    "cacheCreationTokens": 799394097
+    "inputTokens": 1161105,
+    "outputTokens": 160421923,
+    "cacheReadTokens": 32333249662,
+    "cacheCreationTokens": 736708753
   },
   "toolUsage": {
-    "Bash": 98354,
-    "ToolSearch": 1832,
+    "Bash": 91523,
+    "Read": 20997,
+    "ToolSearch": 1772,
     "mcp__t3-code__request_secret": 23,
-    "mcp__t3-code__t3_background_wait": 815,
-    "Monitor": 282,
-    "Read": 22533,
-    "mcp__t3-code__link_pull_request": 277,
-    "mcp__t3-code__watch_pull_request": 298,
+    "mcp__t3-code__t3_background_wait": 796,
+    "Monitor": 275,
+    "mcp__t3-code__link_pull_request": 257,
+    "mcp__t3-code__watch_pull_request": 297,
     "mcp__t3-code__pull_request_read": 281,
     "mcp__t3-code__pull_request_merge": 135,
-    "mcp__t3-code__unwatch_pull_request": 108,
-    "mcp__production-postgres-readonly__execute_sql": 404,
-    "Write": 3082,
-    "Edit": 3509,
-    "Skill": 158,
+    "mcp__t3-code__unwatch_pull_request": 106,
+    "mcp__production-postgres-readonly__execute_sql": 386,
+    "Write": 2739,
+    "Edit": 3363,
+    "Skill": 144,
     "mcp__claude-artifacts__guide": 3,
     "mcp__claude-artifacts__publish_files": 1,
-    "Agent": 764,
-    "ListAgents": 5,
-    "SendMessage": 468,
+    "Agent": 647,
+    "ListAgents": 4,
+    "SendMessage": 18,
     "mcp__context7__resolve-library-id": 29,
     "mcp__context7__query-docs": 36,
     "mcp__t3-code__orchestrator_capabilities": 46,
@@ -10083,7 +9987,7 @@
     "mcp__t3-code__pull_request_update": 66,
     "mcp__t3-code__pull_request_respond": 299,
     "mcp__t3-code__ci_rerun": 36,
-    "TaskStop": 191,
+    "TaskStop": 176,
     "mcp__claude_ai_Notion__notion-get-context": 4,
     "Artifact": 142,
     "mcp__t3-code__t3_preview_list": 2,
@@ -10092,9 +9996,9 @@
     "mcp__linear-server__extract_images": 3,
     "mcp__exa__web_search_exa": 274,
     "mcp__exa__web_fetch_exa": 56,
-    "WebSearch": 251,
-    "WebFetch": 336,
-    "mcp__playwright__browser_navigate": 35,
+    "WebSearch": 231,
+    "WebFetch": 303,
+    "mcp__playwright__browser_navigate": 33,
     "mcp__linear-server__get_document": 6,
     "mcp__t3-code__link_issue": 16,
     "mcp__t3-code__t3_thread_read": 130,
@@ -10127,7 +10031,7 @@
     "mcp__claude_ai_Notion__notion-fetch": 45,
     "mcp__claude_ai_Notion__notion-create-file-upload": 3,
     "mcp__claude_ai_Notion__notion-update-page": 7,
-    "mcp__diffviz-browser__browser_navigate": 15,
+    "mcp__diffviz-browser__browser_navigate": 14,
     "mcp__t3-code__link_pull_requests": 31,
     "AskUserQuestion": 28,
     "mcp__diffviz-browser__browser_resize": 10,
@@ -10136,13 +10040,13 @@
     "Glob": 50,
     "Grep": 403,
     "mcp__claude_ai_Notion__notion-query-data-sources": 1,
-    "mcp__claude_ai_Slack__slack_search_channels": 11,
-    "mcp__claude_ai_Slack__slack_read_channel": 28,
+    "mcp__claude_ai_Slack__slack_search_channels": 10,
+    "mcp__claude_ai_Slack__slack_read_channel": 27,
     "mcp__claude_ai_Notion__notion-get-file-download-urls": 7,
     "mcp__claude_ai_Slack__slack_get_reactions": 2,
     "mcp__claude_ai_Slack__slack_read_user_profile": 18,
     "mcp__claude_ai_Notion__notion-create-pages": 1,
-    "mcp__local-postgres__query": 6,
+    "mcp__local-postgres__query": 4,
     "mcp__t3-code__unlink_pull_request": 2,
     "mcp__t3-code__pull_request_list": 16,
     "mcp__t3-code__schedule_task": 9,
@@ -10160,8 +10064,6 @@
     "mcp__t3-code__preview_resize": 23,
     "mcp__t3-code__t3_project_list": 3,
     "mcp__t3-code__t3_project_create": 2,
-    "mcp__claude_ai_Slack__slack_search_public": 4,
-    "bash": 2,
     "mcp__ccd_turn__update_plan": 114,
     "mcp__Claude_Browser__preview_start": 16,
     "mcp__ccd_turn__wrap_up": 32,
@@ -10228,7 +10130,7 @@
     "mcp__Claude_Browser__form_input": 1,
     "mcp__studio__studio_generate_image": 4,
     "mcp__studio__studio_edit_image": 9,
-    "mcp__studio__pin_resolve": 67,
+    "mcp__studio__pin_resolve": 63,
     "mcp__studio__studio_transfer": 9,
     "mcp__studio__design_guide": 7,
     "mcp__studio__node_screenshot": 43,
@@ -10287,16 +10189,15 @@
     "mcp__canvas__canvas_describe": 2,
     "mcp__contra-studio-app__studio_edit_image": 5,
     "mcp__contra-studio-app__studio_generate_video": 8,
-    "mcp__studio__canvas_read": 7,
+    "mcp__studio__canvas_read": 6,
     "mcp__contra-studio-app__studio_quote_media": 2,
     "mcp__pencil__start_task": 3,
     "mcp__pencil__execute": 12,
     "mcp__pencil__read_skill": 1,
     "mcp__contra-studio-app__studio_get_budget": 12,
     "mcp__canvas__canvas_read_file": 2,
-    "mcp__brand__brand_facts": 1,
-    "mcp__studio__canvas_write_file": 2,
-    "mcp__studio__canvas_read_file": 2
+    "mcp__studio__canvas_write_file": 1,
+    "mcp__studio__canvas_read_file": 1
   },
   "modelBreakdown": {
     "opus-4.5": {
