@@ -1,23 +1,29 @@
 {
-  "generatedAt": "2026-12-14T13:01:44.457Z",
+  "generatedAt": "2026-12-14T17:00:34.923Z",
   "username": "jaobrown",
   "summary": {
-    "totalSessions": 1462,
-    "totalDurationMs": 8531599362,
-    "totalTokens": 32689829590,
+    "totalSessions": 1463,
+    "totalDurationMs": 8532203063,
+    "totalTokens": 32691671145,
     "projectCount": 357
   },
   "projects": [
     {
       "projectName": "top secret",
-      "totalSessions": 446,
-      "totalDurationMs": 5158157461,
+      "totalSessions": 447,
+      "totalDurationMs": 5158761162,
       "sessions": [
+        {
+          "id": "1bf95ce2-4b90-4fe8-91fe-f56f3e9128eb",
+          "title": "**********",
+          "timestamp": "2026-12-14T16:28:32.302Z",
+          "totalDurationMs": 24959
+        },
         {
           "id": "4e455a10-bd9c-480c-94d0-e99c8d9c578d",
           "title": "**********",
           "timestamp": "2026-12-14T12:23:51.389Z",
-          "totalDurationMs": 2047330
+          "totalDurationMs": 2626072
         },
         {
           "id": "a0f6e5dd-3cc4-47d8-8ad3-28e728a62840",
@@ -9380,8 +9386,8 @@
   ],
   "activity": {
     "2026-12-14": {
-      "sessions": 1,
-      "durationMs": 2047330
+      "sessions": 2,
+      "durationMs": 2651031
     },
     "2026-12-13": {
       "sessions": 2,
@@ -9601,14 +9607,14 @@
     }
   },
   "tokenUsage": {
-    "inputTokens": 1155107,
-    "outputTokens": 156325933,
-    "cacheReadTokens": 31807168280,
-    "cacheCreationTokens": 725180270
+    "inputTokens": 1155129,
+    "outputTokens": 156331880,
+    "cacheReadTokens": 31808739256,
+    "cacheCreationTokens": 725444880
   },
   "toolUsage": {
-    "Bash": 90445,
-    "Read": 20861,
+    "Bash": 90451,
+    "Read": 20864,
     "ToolSearch": 1723,
     "mcp__t3-code__t3_thread_search": 20,
     "mcp__t3-code__t3_thread_read": 126,
